@@ -10,6 +10,13 @@ Five skills by K. Sammy, built with Claude. Each one has a promo video made with
 | **[Scroll World](plugins/scroll-world-site/skills/scroll-world-site/SKILL.md)** | Builds websites where scrolling carries the visitor through a 3D place. | [Video](videos/scroll-world-promo.mp4) | [scroll-world-site.skill](https://github.com/K-Sammy99/creative-skills/raw/main/downloads/scroll-world-site.skill) | [Prompt](prompts/scroll-world-site.md) |
 | **[Punchline Promo](plugins/punchline-promo/skills/punchline-promo/SKILL.md)** | Makes short promos: confident setup, sudden fail, cut to credits, clear message. | [Video](videos/punchline-promo.mp4) | [punchline-promo.skill](https://github.com/K-Sammy99/creative-skills/raw/main/downloads/punchline-promo.skill) | [Prompt](prompts/punchline-promo.md) |
 
+## Apps promoted with these skills
+
+| App | What it is | Videos |
+|---|---|---|
+| **[PORCIA](https://porcia-projects.vercel.app)** | Plans a project and splits the work fairly | [Promo](https://github.com/K-Sammy99/creative-skills/raw/main/videos/porcia-promo.mp4) |
+| **[Wonderland Seasons](https://wonderland-seasons.vercel.app)** | Celebrates the whole Christian year | [Journey](https://github.com/K-Sammy99/creative-skills/raw/main/videos/wonderland-seasons-journey.mp4), [Carol gag](https://github.com/K-Sammy99/creative-skills/raw/main/videos/wonderland-seasons-carol-gag.mp4) |
+
 ## Install
 
 **In the Claude app:** download a `.skill` file above and upload it where you manage your skills. If your app does not accept it, rename it to end in `.zip`. Menus and availability depend on your plan and organization.
