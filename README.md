@@ -14,7 +14,7 @@ Five skills by [K. Sammy](https://github.com/K-Sammy99), built with Claude. Each
 
 | App | What it is | Videos |
 |---|---|---|
-| **[PORCIA](https://porcia-projects.vercel.app)** | Plans a project and splits the work fairly | [Promo](https://github.com/K-Sammy99/creative-skills/raw/main/videos/porcia-promo.mp4) |
+| **[PORCIA](https://porcia-projects.vercel.app)** | Plans a project and splits the work fairly | [Realistic promo](https://github.com/K-Sammy99/creative-skills/raw/main/videos/porcia-promo-real.mp4), [Animated promo](https://github.com/K-Sammy99/creative-skills/raw/main/videos/porcia-promo.mp4) |
 | **[Wonderland Seasons](https://wonderland-seasons.vercel.app)** | Celebrates the whole Christian year | [Journey](https://github.com/K-Sammy99/creative-skills/raw/main/videos/wonderland-seasons-journey.mp4), [Carol gag](https://github.com/K-Sammy99/creative-skills/raw/main/videos/wonderland-seasons-carol-gag.mp4) |
 
 ## Install
@@ -39,6 +39,7 @@ Style Atlas and Question Setter need nothing extra (the question checker uses pl
 - **Creator and creative director:** [K. Sammy (@K-Sammy99)](https://github.com/K-Sammy99)
 - **Writing, design, code, animation, music and editing:** Claude
 - **Ideas that started it:** the list of 21 styles by @Bé Nọc Ds; Exam Prep Kit by Reuben Amuzu. Nothing was copied from them.
+- **PORCIA corridor scene:** made with AI, using Kling. The people are not real.
 - **Tools:** Chrome, FFmpeg, Python, three.js, open-licensed fonts
 
 Dawn, Halo Five and Sola are invented brands.
