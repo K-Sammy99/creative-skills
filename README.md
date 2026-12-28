@@ -1,6 +1,6 @@
 # Creative skills for Claude
 
-Five skills by K. Sammy, built with Claude. Each one has a promo video made with its own method and a ready-to-paste prompt.
+Five skills by [K. Sammy](https://github.com/K-Sammy99), built with Claude. Each one has a promo video made with its own method and a ready-to-paste prompt.
 
 | Skill | What it does | Watch | Download | Prompt |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Style Atlas and Question Setter need nothing extra (the question checker uses pl
 
 ## Credits
 
-- **Creator and creative director:** K. Sammy
+- **Creator and creative director:** [K. Sammy (@K-Sammy99)](https://github.com/K-Sammy99)
 - **Writing, design, code, animation, music and editing:** Claude
 - **Ideas that started it:** the list of 21 styles by @Bé Nọc Ds; Exam Prep Kit by Reuben Amuzu. Nothing was copied from them.
 - **Tools:** Chrome, FFmpeg, Python, three.js, open-licensed fonts
