@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- Scroll World template: a place you travel through, ending on a screen that becomes the page.
+     Change: the text, the colours in C, buildWorld() (what is in the place) and SHOTS (how the camera moves). -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sola lanterns</title>
+<meta name="description" content="Sola makes solar lanterns. Walk through the workshop, then see the lantern.">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#1d3b45;color:#1b1510;font:18px/1.55 'Inter Display',Inter,system-ui,sans-serif;overflow-x:hidden}
+#gl{position:fixed;inset:0;width:100%;height:100%}#track{height:900vh}
+.ui{position:fixed;z-index:3;color:#fff}#brand{left:32px;top:26px;font-weight:800;font-size:22px}#skip{right:32px;top:18px;color:#1b1510;background:#ffd9a0;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#label{right:48px;bottom:56px;width:min(420px,80vw);text-align:right;text-shadow:0 2px 14px rgba(20,8,0,.6);transition:none}#label b{display:block;font-size:clamp(32px,3.4vw,60px);line-height:1;letter-spacing:-.03em;margin-bottom:10px}#label span{font-size:clamp(18px,1.4vw,26px)}
+#bar{left:0;bottom:0;height:6px;background:#ffb35c;width:0}
+#screen{position:fixed;left:0;top:0;width:100vw;height:100vh;overflow:hidden;transform-origin:0 0;z-index:2;background:#ffb35c;visibility:hidden}
+#page{position:absolute;left:0;right:0;top:0}
+#page header{height:100vh;position:relative;overflow:hidden;background:#ffb35c}#page nav{display:flex;gap:28px;padding:30px 48px;font-weight:600}#page nav b{margin-right:auto;font-size:24px}#page nav a{color:inherit}
+#page h1{position:absolute;left:48px;top:20vh;margin:0;font-size:clamp(60px,12.5vw,260px);line-height:.84;letter-spacing:-.06em;font-weight:800}
+#page header p{position:absolute;left:54px;bottom:9vh;margin:0;font-size:clamp(20px,1.9vw,36px);line-height:1.25;max-width:20em;font-weight:500}
+#page header svg{position:absolute;right:7vw;top:12vh;height:80vh}
+.cols{position:relative;height:120vh;display:flex;overflow:hidden;background:#fff8ec}.col{flex:1;transform:skewX(-9deg);padding:11vh 3.2vw 0;overflow:hidden}.col:first-child{margin-left:-12vh;padding-left:15vh;background:#fff8ec}.col:nth-child(2){background:#17454f;color:#fff}.col:last-child{background:#e2552b;color:#fff;margin-right:-12vh;padding-right:15vh}.col>div{transform:skewX(9deg)}
+.col h2{font-size:clamp(34px,4.4vw,88px);line-height:.95;letter-spacing:-.04em;margin:0 0 18px}.col p{font-size:clamp(17px,1.35vw,26px);margin:0 0 26px;max-width:24em}.col svg{width:78%;max-height:62vh}
+@media(max-width:760px){#page h1{top:14vh}#page header svg{height:44vh;top:42vh;right:4vw}#page header p{bottom:5vh;max-width:60vw}.cols{display:block;height:auto}.col,.col>div{transform:none}.col,.col:first-child,.col:last-child{margin:0;padding:48px 24px}#page nav a{display:none}}
+.still #gl,.still #track,.still .ui{display:none}.still #screen{position:static;visibility:visible;transform:none!important;height:auto;overflow:visible}.still #page{position:static;transform:none!important}
+</style></head><body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="ui" id="brand">Sola</div><a class="ui" id="skip" href="#page">Skip to the page</a><div class="ui" id="label" aria-live="polite"><b></b><span></span></div><div class="ui" id="bar"></div>
+<div id="track"></div>
+<main id="screen"><div id="page" tabindex="-1">
+ <header><nav><b>Sola</b><a href="#lantern">The lantern</a><a href="#drawing">The drawing</a><a href="#app">The app</a></nav><h1>Bring<br>the sun<br>inside.</h1><p>A lantern that fills up on daylight and gives it back after dark.</p>
+ <svg viewBox="0 0 400 700" aria-hidden="true"><circle cx="200" cy="380" r="200" fill="#fff1cf"/><path d="M110 190a90 120 0 0 1 180 0" fill="none" stroke="#1b1510" stroke-width="16"/><rect x="80" y="180" width="240" height="60" rx="18" fill="#1b1510"/><rect x="96" y="240" width="208" height="270" fill="#fffdf4"/><path d="M200 300q60 80 60 130a60 60 0 0 1-120 0q0-50 60-130z" fill="#ff8a2b"/><path d="M200 380q28 36 28 62a28 28 0 0 1-56 0q0-26 28-62z" fill="#ffe08a"/><path d="M148 240V510M252 240V510" stroke="#1b1510" stroke-width="8"/><rect x="64" y="510" width="272" height="66" rx="18" fill="#1b1510"/></svg></header>
+ <section class="cols"><div class="col" id="lantern"><div><h2>The lantern</h2><p>Leave it on a windowsill in the morning. Carry it out at night.</p><svg viewBox="0 0 300 380"><circle cx="150" cy="180" r="130" fill="#ffd27a"/><path d="M95 110a55 76 0 0 1 110 0" fill="none" stroke="#1b1510" stroke-width="12"/><rect x="74" y="104" width="152" height="36" rx="10" fill="#1b1510"/><rect x="86" y="140" width="128" height="170" fill="#fff"/><path d="M150 180q38 50 38 82a38 38 0 0 1-76 0q0-32 38-82z" fill="#ff8a2b"/><rect x="64" y="310" width="172" height="42" rx="10" fill="#1b1510"/></svg></div></div>
+ <div class="col" id="drawing"><div><h2>The drawing</h2><p>One frame, four panes, no screws you can see.</p><svg viewBox="0 0 300 380" fill="none" stroke="#ffd9a0" stroke-width="3" id="draw"><path d="M95 110a55 76 0 0 1 110 0"/><path d="M74 104h152v36H74z"/><path d="M86 140v170M214 140v170M128 140v170M172 140v170"/><path d="M64 310h172v42H64z"/><path d="M20 140v170M10 140h20M10 310h20"/><path d="M64 372h172M64 362v18M236 362v18"/><path d="M150 180q38 50 38 82a38 38 0 0 1-76 0q0-32 38-82z"/></svg></div></div>
+ <div class="col" id="app"><div><h2>The app</h2><p>See how much light is left, and set when it wakes.</p><svg viewBox="0 0 300 420"><rect x="50" y="0" width="200" height="410" rx="34" fill="#1b1510"/><rect x="60" y="10" width="180" height="390" rx="26" fill="#fff8ec"/><circle cx="150" cy="130" r="58" fill="none" stroke="#f1dcb8" stroke-width="18"/><path d="M150 72a58 58 0 1 1-55 40" fill="none" stroke="#ff8a2b" stroke-width="18" stroke-linecap="round"/><text x="150" y="143" text-anchor="middle" font-size="36" font-weight="800" fill="#1b1510">82%</text><rect x="80" y="230" width="140" height="44" rx="12" fill="#ffd27a"/><rect x="80" y="286" width="140" height="44" rx="12" fill="#f1e3c8"/><rect x="80" y="342" width="140" height="36" rx="18" fill="#17454f"/></svg></div></div></section>
+</div></main>
+<script type="module">
+import * as THREE from 'three';
+const $=s=>document.querySelector(s),film=location.hash==='#film',clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x)};
+const C={skyTop:'#17454f',skyMid:'#e2764a',skyLow:'#ffd08a',sand:'#c9743f',sandFar:'#8f4a37',wall:'#e8a368',room:'#f0bd86',floor:'#8a4b2c',glow:'#ffb347',word:'SOLA'};
+/* Camera stops: s is scroll progress 0-1. Two stops close together in place make a pause. */
+const SHOTS=[
+ {s:0,p:[0,4.2,48],l:[0,10.5,-20]},{s:.12,p:[0,4,40],l:[0,10,-20]},{s:.34,p:[0,2.5,7],l:[0,2.5,-10]},{s:.44,p:[-1.2,2.4,-3],l:[1.6,2,-9]},{s:.52,p:[-1.5,2.3,-4.6],l:[1.8,1.9,-9.4]},
+ {s:.64,p:[0,2.3,-15],l:[.4,2.2,-24]},{s:.74,p:[0,2.3,-20.5],l:[0,2,-32]},{s:.84,p:[0,2.35,-28.5],l:[0,1.75,-36]}];
+const LABELS=[[-.1,.08,'Sola','Scroll to walk in.'],[.41,.56,'The lantern','Fills by day, glows by night.'],[.6,.73,'The wall','Every one tested by hand.'],[.76,.87,'The desk','Look at the screen.']];
+let R;try{R=new THREE.WebGLRenderer({canvas:$('#gl'),antialias:true})}catch(e){}
+if(!R||(!film&&matchMedia('(prefers-reduced-motion:reduce)').matches))document.body.classList.add('still');else start();
+
+function start(){
+R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.15;
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,.05,400);scene.fog=new THREE.Fog(C.skyMid,60,190);
+const mat=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.95,...o}),add=(g,m,x=0,y=0,z=0,par=scene,sh=true)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=sh;par.add(o);return o},box=(w,h,d,m,x,y,z,par)=>add(new THREE.BoxGeometry(w,h,d),m,x,y,z,par);
+const tex=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t};
+const glowT=tex(128,128,(g)=>{const q=g.createRadialGradient(64,64,0,64,64,64);q.addColorStop(0,'rgba(255,215,140,1)');q.addColorStop(.25,'rgba(255,170,70,.5)');q.addColorStop(1,'rgba(255,140,40,0)');g.fillStyle=q;g.fillRect(0,0,128,128)});
+const flames=[],glow=(x,y,z,s,par=scene,a=.8)=>{const o=new THREE.Sprite(new THREE.SpriteMaterial({map:glowT,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true,opacity:a,fog:false}));o.position.set(x,y,z);o.scale.set(s,s,1);par.add(o);flames.push([o,s]);return o};
+const dark=mat('#2a1810',{roughness:.5}),lit=new THREE.MeshBasicMaterial({color:'#ffdf94',toneMapped:false}),flame=new THREE.MeshBasicMaterial({color:'#ff8a1f',toneMapped:false});
+function lantern(x,y,z,k,par=scene,g=true){const o=new THREE.Group();add(new THREE.CylinderGeometry(.42,.42,.9,20),lit,0,.6,0,o,false);add(new THREE.SphereGeometry(.17,12,10),flame,0,.5,.3,o,false).scale.set(1,1.7,1);add(new THREE.CylinderGeometry(.5,.56,.18,20),dark,0,.09,0,o);add(new THREE.CylinderGeometry(.34,.52,.24,20),dark,0,1.15,0,o);for(let i=0;i<6;i++)add(new THREE.CylinderGeometry(.03,.03,.9,6),dark,Math.cos(i*1.047)*.45,.6,Math.sin(i*1.047)*.45,o);const t=add(new THREE.TorusGeometry(.3,.035,8,24,Math.PI),dark,0,1.25,0,o);if(g)glow(0,.62,.2,3.2,o);o.position.set(x,y,z);o.scale.setScalar(k);par.add(o);return o}
+
+/* ---------- the place ---------- */
+let word;
+(function buildWorld(){
+ const sky=tex(8,512,(g,w,h)=>{const q=g.createLinearGradient(0,0,0,h);q.addColorStop(0,C.skyTop);q.addColorStop(.33,'#3f6a6b');q.addColorStop(.43,C.skyMid);q.addColorStop(.5,C.skyLow);q.addColorStop(1,C.skyLow);g.fillStyle=q;g.fillRect(0,0,w,h)});
+ add(new THREE.SphereGeometry(230,24,24),new THREE.MeshBasicMaterial({map:sky,side:THREE.BackSide,fog:false,toneMapped:false}),0,0,-20,scene,false);
+ const st=new Float32Array(900);for(let i=0;i<300;i++){const r=k=>{const x=Math.sin(i*k)*43758.5;return x-Math.floor(x)},a=r(12.98)*6.283,e=.3+r(78.23)*1.1;st[i*3]=Math.cos(a)*Math.cos(e)*215;st[i*3+1]=Math.sin(e)*215;st[i*3+2]=-Math.abs(Math.sin(a)*Math.cos(e)*215)}const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.BufferAttribute(st,3));scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:'#fff3da',size:2,sizeAttenuation:false,fog:false})));
+ // giant word behind the building and dunes
+ const wt=tex(2048,640,(g,w,h)=>{g.font="800 620px 'Inter Display',Inter,system-ui,sans-serif";g.textAlign='center';g.fillStyle='#fff';g.letterSpacing='-20px';g.fillText(C.word,w/2,540,w-40)});
+ word=add(new THREE.PlaneGeometry(88,27.5),new THREE.MeshBasicMaterial({map:wt,transparent:true,fog:false,toneMapped:false}),0,21,-62,scene,false);
+ // dunes
+ const dune=(w,d,x,z,amp,col,s)=>{const g=new THREE.PlaneGeometry(w,d,90,60);g.rotateX(-Math.PI/2);const p=g.attributes.position;for(let i=0;i<p.count;i++){const X=p.getX(i)+x,Z=p.getZ(i)+z,r=Math.sin(X*.05+Z*.03+s)+Math.sin(X*.021-Z*.07+s*2)*.7+Math.sin(X*.13+Z*.05+s)*.18,far=clamp((Math.abs(X)-13)/22);p.setY(i,Math.max(-.02,(r+.7)*amp*far)-(far<.001?.02:0))}g.computeVertexNormals();return add(g,mat(col),x,0,z)};
+ dune(170,110,0,18,3.4,C.sand,1.2);dune(260,50,0,-72,5.2,C.sandFar,4);
+ for(const[x,z,s]of[[-52,-84,18],[-24,-92,12],[38,-88,16],[66,-80,21]])add(new THREE.ConeGeometry(s*1.5,s,5),mat('#6d3a39'),x,s/2-2,z,scene,false).rotation.y=x;
+ // lantern path to the door
+ for(let i=0;i<7;i++)for(const k of[-1,1])lantern(k*(2.3+i*.34),0,5+i*4.6,.62+(i==6?.0:0));
+ // workshop: front wall with an arched door
+ const f=new THREE.Shape();f.moveTo(-9,0);f.lineTo(9,0);f.lineTo(9,6.4);f.lineTo(5,6.4);f.lineTo(5,7.6);f.lineTo(-5,7.6);f.lineTo(-5,6.4);f.lineTo(-9,6.4);const d=new THREE.Path();d.moveTo(-1.55,0);d.lineTo(-1.55,2.9);d.absarc(0,2.9,1.55,Math.PI,0,true);d.lineTo(1.55,0);d.lineTo(-1.55,0);f.holes.push(d);for(const x of[-6.2,6.2,-3.9,3.9]){const q=new THREE.Path();q.moveTo(x-.55,2);q.lineTo(x-.55,3.6);q.absarc(x,3.6,.55,Math.PI,0,true);q.lineTo(x+.55,2);q.lineTo(x-.55,2);f.holes.push(q)}
+ const W=mat(C.wall),M=mat(C.room,{side:THREE.DoubleSide});add(new THREE.ExtrudeGeometry(f,{depth:.7,bevelEnabled:false}),W,0,0,-.7);
+ for(const x of[-6.2,6.2,-3.9,3.9])add(new THREE.PlaneGeometry(1.4,2.6),new THREE.MeshBasicMaterial({color:'#ffc266'}),x,2.9,-.75,scene,false),glow(x,3,.3,3.6,scene,.45);
+ const dome=add(new THREE.SphereGeometry(3.6,32,16,0,6.3,0,1.57),mat('#d98a55'),0,7.3,-7);box(.16,2,.16,dark,0,11.6,-7);glow(0,12.7,-7,3);
+ for(let i=-4;i<=4;i++)box(.24,.24,1.4,dark,i*1.9+.1,5.7,.2);
+ // inside: one long run of three rooms
+ const FL=mat(C.floor,{roughness:.6});box(18,.1,40,FL,0,.0,-20.5);const roof=box(18,.3,40,M,0,5.4,-20.5);for(const k of[-1,1])box(.3,5.6,40,M,k*5.2,2.7,-20.5);
+ const arch=z=>{const a=new THREE.Shape();a.moveTo(-5.2,0);a.lineTo(5.2,0);a.lineTo(5.2,5.4);a.lineTo(-5.2,5.4);const q=new THREE.Path();q.moveTo(-2.2,0);q.lineTo(-2.2,2.6);q.absarc(0,2.6,2.2,Math.PI,0,true);q.lineTo(2.2,0);q.lineTo(-2.2,0);a.holes.push(q);add(new THREE.ExtrudeGeometry(a,{depth:.5,bevelEnabled:false}),M,0,0,z)};arch(-14);arch(-26.5);
+ for(let i=0;i<12;i++)box(10.4,.26,.26,dark,0,5.12,-2-i*3.1);
+ // room 1: the lantern on a plinth
+ add(new THREE.CylinderGeometry(1.15,1.3,.9,40),mat('#fbe3c2'),1.9,.45,-9.6);lantern(1.9,.9,-9.6,1.35);glow(1.9,1.8,-9.4,8,scene,.55);box(3,.7,1,mat('#a9582f'),-3.4,.35,-11);add(new THREE.CylinderGeometry(3,3,.04,40),mat('#e2552b'),1.6,.07,-9.4);
+ add(new THREE.CylinderGeometry(.5,.36,1,18),mat('#17454f'),4,.5,-12.6);for(let i=0;i<9;i++){const l=add(new THREE.SphereGeometry(.5,8,6),mat('#4d6b45'),4+Math.cos(i*2.4)*.5,1.5+i*.16,-12.6+Math.sin(i*2.4)*.5);l.scale.set(.35,1.3,.18);l.rotation.set(Math.sin(i*2.4)*.6,i*2.4,Math.cos(i*2.4)*-.6)}
+ // room 2: lantern shelves
+ for(const k of[-1,1])for(let r=0;r<4;r++){box(.7,.09,10.6,dark,k*4.75,.75+r*1.12,-20.1);for(let i=0;i<9;i++)lantern(k*4.7,.8+r*1.12,-15.6-i*1.13,.52,scene,(i+r)%2==0)}
+ // room 3: window, desk, screen
+ box(10.4,1.6,.3,M,0,.8,-39.6);box(10.4,.9,.3,M,0,5,-39.6);for(const k of[-1,1])box(1.7,5.4,.3,M,k*4.4,2.7,-39.6);for(const x of[0])box(.12,3,.12,dark,x,3.1,-39.6);
+ box(5.2,.16,2,mat('#6b3a22',{roughness:.5}),0,1.2,-36);for(const x of[-2.4,2.4])box(.16,1.2,1.7,dark,x,.6,-36);lantern(1.95,1.28,-36.2,.62);for(let i=0;i<4;i++)box(1.1-.1*i,.11,.75,mat(['#17454f','#e2552b','#fff1dc','#ffb347'][i]),-1.8,1.34+i*.11,-36.1).rotation.y=i*.12;add(new THREE.CylinderGeometry(.12,.1,.22,18),mat('#fff1dc'),1.05,1.39,-35.55);
+})();
+scene.add(new THREE.HemisphereLight('#ffd9b0','#5b2f2a',1.5));
+const sun=new THREE.DirectionalLight('#ffb27a',2.4);sun.position.set(-34,20,34);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-40,right:40,top:34,bottom:-24,near:1,far:130});sun.shadow.bias=-.0006;sun.shadow.normalBias=.06;scene.add(sun);
+for(const[x,y,z,i,d]of[[0,2.2,3,30,16],[.6,3.6,-7.4,46,15],[0,3.6,-20,46,16],[.6,3.8,-33.5,44,15]]){const p=new THREE.PointLight('#ffb765',i,d,1.7);p.position.set(x,y,z);scene.add(p)}
+
+/* ---------- the screen that becomes the page ---------- */
+const tab=new THREE.Group();tab.position.set(0,1.98,-36.05);tab.rotation.x=-.2;scene.add(tab);
+const SH=1.12;let SW=2;const body=box(1,1,.07,dark,0,0,-.045,tab),stand=box(.5,.5,.06,dark,0,-.55,-.2,tab);stand.rotation.x=.55;
+const scr=$('#screen'),page=$('#page'),label=$('#label');
+const curve=k=>{const n=SHOTS.length;return s=>{let i=0;while(i<n-2&&s>SHOTS[i+1].s)i++;const a=SHOTS[Math.max(0,i-1)],b=SHOTS[i],c=SHOTS[i+1],d=SHOTS[Math.min(n-1,i+2)],h=c.s-b.s,t=clamp((s-b.s)/h);return[0,1,2].map(j=>{const m1=i?(c[k][j]-a[k][j])/(c.s-a.s)*h:0,m2=i<n-2?(d[k][j]-b[k][j])/(d.s-b.s)*h:0,t2=t*t,t3=t2*t;return(2*t3-3*t2+1)*b[k][j]+(t3-2*t2+t)*m1+(-2*t3+3*t2)*c[k][j]+(t3-t2)*m2})}};
+const P=curve('p'),L=curve('l'),v=new THREE.Vector3(),q1=new THREE.Quaternion(),q2=new THREE.Quaternion(),m4=new THREE.Matrix4(),LAND=.97;
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function size(){R.setPixelRatio(film?1:Math.min(devicePixelRatio,1.75));R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.fov=cam.aspect<1?62:42;cam.updateProjectionMatrix();SW=SH*cam.aspect;word.scale.setScalar(cam.aspect<.8?.86:1);body.scale.set(SW+.09,SH+.09,1);R.shadowMap.needsUpdate=true}
+/* maps the page's rectangle onto four points on screen */
+function quad(w,h,[a,b,c,d]){const dx1=b[0]-c[0],dx2=d[0]-c[0],dx3=a[0]-b[0]+c[0]-d[0],dy1=b[1]-c[1],dy2=d[1]-c[1],dy3=a[1]-b[1]+c[1]-d[1],D=dx1*dy2-dx2*dy1,g=(dx3*dy2-dx2*dy3)/D,k=(dx1*dy3-dx3*dy1)/D;return`matrix3d(${[(b[0]-a[0]+g*b[0])/w,(b[1]-a[1]+g*b[1])/w,0,g/w,(d[0]-a[0]+k*d[0])/h,(d[1]-a[1]+k*d[1])/h,0,k/h,0,0,1,0,a[0],a[1],0,1].map(x=>+x.toFixed(9)).join()})`}
+function set(s,scrolled=0,time=0){
+ s=clamp(s);const last=SHOTS[SHOTS.length-1].s,e=smooth((s-last)/(LAND-last)),u=Math.min(s,last);
+ cam.position.set(...P(u));const sway=(1-smooth(s/.9));cam.position.x+=(mx*1.2+Math.sin(time*.5)*.12)*sway;cam.position.y+=(-my*.5+Math.sin(time*.7)*.05)*sway;m4.lookAt(cam.position,v.set(...L(u)),cam.up);cam.quaternion.setFromRotationMatrix(m4);
+ if(e>0){const d=SH/2/Math.tan(cam.fov*Math.PI/360);tab.updateMatrixWorld();v.set(0,0,d).applyMatrix4(tab.matrixWorld);cam.position.lerp(v,e);tab.getWorldQuaternion(q2);cam.quaternion.slerp(q2,e)}
+ cam.updateMatrixWorld();flames.forEach(([o,k],i)=>{const f=k*(1+.05*Math.sin(time*6+i*1.7));o.scale.set(f,f,1)});
+ word.visible=s<.45;const landed=s>=LAND;
+ if(s>.62){const w=innerWidth,h=innerHeight;if(landed)scr.style.transform='none';else scr.style.transform=quad(w,h,[[-1,1],[1,1],[1,-1],[-1,-1]].map(([x,y])=>{v.set(x*SW/2,y*SH/2,0);tab.localToWorld(v).project(cam);return[(v.x+1)/2*w,(1-v.y)/2*h]}));scr.style.visibility='visible'}else scr.style.visibility='hidden';
+ scr.style.pointerEvents=landed?'auto':'none';page.style.transform=`translateY(${-scrolled}px)`;
+ const l=LABELS.find(x=>s>x[0]&&s<x[1]);label.style.opacity=l?Math.min(1,(s-l[0])/.02,(l[1]-s)/.02):0;if(l&&label.firstChild.textContent!==l[2]){label.firstChild.textContent=l[2];label.lastChild.textContent=l[3]}
+ $('#bar').style.width=s*100+'%';for(const i of['#bar','#brand','#skip'])$(i).style.opacity=landed?0:1;$('#skip').style.pointerEvents=landed?'none':'auto';
+ draw(clamp((scrolled-innerHeight*.25)/(innerHeight*.6)));if(!landed)R.render(scene,cam)}
+const lines=[...document.querySelectorAll('#draw path')].map(p=>[p,p.getTotalLength()]);const draw=k=>lines.forEach(([p,n],i)=>{p.style.strokeDasharray=n;p.style.strokeDashoffset=n*(1-clamp(k*2-i*.13))});
+size();window.World={set,word,size};
+if(!film){const T=$('#track');let cur=0;const world=()=>innerHeight*8,fit=()=>{size();T.style.height=world()+page.offsetHeight+'px'};fit();addEventListener('resize',fit);
+ $('#skip').onclick=e=>{e.preventDefault();cur=world();scrollTo(0,world()+2);page.focus({preventScroll:true})};
+ document.querySelectorAll('#page nav a').forEach(a=>a.onclick=e=>{e.preventDefault();scrollTo({top:world()+innerHeight,behavior:'smooth'})});
+ requestAnimationFrame(function f(t){const y=scrollY;cur+=(y-cur)*.12;if(Math.abs(y-cur)<.5)cur=y;const w=world();set(cur/w,Math.max(0,cur-w),t/1000);requestAnimationFrame(f)})}
+}
+</script></body></html>

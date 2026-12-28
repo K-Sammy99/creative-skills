@@ -1,0 +1,10 @@
+{
+  "name": "question-setter",
+  "version": "1.0.0",
+  "description": "Sets fair questions on any subject, checks the facts and sums, and corrects mistakes.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

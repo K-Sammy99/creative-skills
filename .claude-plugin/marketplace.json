@@ -1,0 +1,41 @@
+{
+  "name": "k-sammy-creative-skills",
+  "owner": {
+    "name": "K. Sammy"
+  },
+  "metadata": {
+    "description": "Five creative skills for Claude"
+  },
+  "plugins": [
+    {
+      "name": "style-atlas",
+      "source": "./plugins/style-atlas",
+      "description": "Picks and applies the right look from 21 design styles for any product.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "hero-intro",
+      "source": "./plugins/hero-intro",
+      "description": "Introduces products, features or teams in a superhero-style title sequence.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "question-setter",
+      "source": "./plugins/question-setter",
+      "description": "Sets fair questions on any subject, checks the facts and sums, and corrects mistakes.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "scroll-world-site",
+      "source": "./plugins/scroll-world-site",
+      "description": "Builds websites where scrolling carries the visitor through a 3D place.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "punchline-promo",
+      "source": "./plugins/punchline-promo",
+      "description": "Makes short promos: confident setup, sudden fail, cut to credits, clear message.",
+      "version": "1.0.0"
+    }
+  ]
+}

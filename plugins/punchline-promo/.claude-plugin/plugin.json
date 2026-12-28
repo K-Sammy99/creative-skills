@@ -1,0 +1,10 @@
+{
+  "name": "punchline-promo",
+  "version": "1.0.0",
+  "description": "Makes short promos: confident setup, sudden fail, cut to credits, clear message.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

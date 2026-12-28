@@ -1,0 +1,10 @@
+{
+  "name": "style-atlas",
+  "version": "1.0.0",
+  "description": "Picks and applies the right look from 21 design styles for any product.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

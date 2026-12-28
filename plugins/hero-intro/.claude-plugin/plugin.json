@@ -1,0 +1,10 @@
+{
+  "name": "hero-intro",
+  "version": "1.0.0",
+  "description": "Introduces products, features or teams in a superhero-style title sequence.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

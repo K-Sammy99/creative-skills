@@ -1,0 +1,10 @@
+{
+  "name": "scroll-world-site",
+  "version": "1.0.0",
+  "description": "Builds websites where scrolling carries the visitor through a 3D place.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}
