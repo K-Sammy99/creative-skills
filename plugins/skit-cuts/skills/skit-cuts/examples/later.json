@@ -1,0 +1,16 @@
+{
+ "look": "later",
+ "size": "1080x1920",
+ "media": [
+  "before.mp4",
+  "after.mp4"
+ ],
+ "caption_before": "“I’ll do it in one trip.”",
+ "card": "Four seconds later",
+ "caption_after": "It was not one trip.",
+ "end": {
+  "name": "Study Hall",
+  "line": "Lockers. Because one trip is a myth.",
+  "link": "studyhall.example"
+ }
+}

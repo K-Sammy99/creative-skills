@@ -1,0 +1,10 @@
+{
+  "name": "launch-teaser",
+  "version": "1.0.0",
+  "description": "Turns photos and clips into a coming-soon or event teaser that ends with what, when and where.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

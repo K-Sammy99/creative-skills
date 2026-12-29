@@ -1,0 +1,20 @@
+{
+ "look": "event",
+ "size": "1080x1920",
+ "name": "Study Hall",
+ "date": "14 February",
+ "place": "The Old Library, Accra",
+ "link": "studyhall.example",
+ "title": "Book your place",
+ "by": "Student Union",
+ "media": [
+  "detail.jpg",
+  "place.jpg",
+  {
+   "src": "people.mp4",
+   "start": 0,
+   "seconds": 3
+  },
+  "face.jpg"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "logo-reveal",
+  "version": "1.0.0",
+  "description": "Turns an existing logo into a short animated film, in the look that suits the organisation.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

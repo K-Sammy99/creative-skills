@@ -1,0 +1,10 @@
+{
+  "name": "skit-cuts",
+  "version": "1.0.0",
+  "description": "Writes, plans and edits short comedy skits from ordinary phone clips.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

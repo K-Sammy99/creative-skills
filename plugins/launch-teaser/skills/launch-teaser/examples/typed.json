@@ -1,0 +1,20 @@
+{
+ "look": "typed",
+ "size": "1080x1920",
+ "name": "Study Hall",
+ "date": "14 February",
+ "place": "The Old Library, Accra",
+ "link": "studyhall.example",
+ "hook": "Something big is coming",
+ "title": "Stay tuned",
+ "media": [
+  "detail.jpg",
+  "place.jpg",
+  {
+   "src": "people.mp4",
+   "start": 0,
+   "seconds": 3
+  },
+  "face.jpg"
+ ]
+}

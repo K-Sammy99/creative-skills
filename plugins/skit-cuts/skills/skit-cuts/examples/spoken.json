@@ -1,0 +1,25 @@
+{
+ "look": "spoken",
+ "size": "1080x1920",
+ "media": [
+  "talk.mp4",
+  "reaction.mp4"
+ ],
+ "words": [
+  {
+   "text": "It’s only a few books",
+   "at": 0.2,
+   "to": 1.4
+  },
+  {
+   "text": "I can see perfectly fine",
+   "at": 1.45,
+   "to": 2.7
+  }
+ ],
+ "reaction": "…",
+ "end": {
+  "name": "Study Hall",
+  "line": "Put the books down."
+ }
+}

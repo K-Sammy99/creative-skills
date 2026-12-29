@@ -1,0 +1,14 @@
+{
+ "look": "later",
+ "size": "1080x1920",
+ "media": [
+  "before-left.mp4",
+  "before-right.mp4",
+  "after-left.mp4",
+  "after-right.mp4"
+ ],
+ "caption_before": "“Quick call. Two minutes.”",
+ "card": "Three hours later",
+ "caption_after": "",
+ "layout": "duo"
+}

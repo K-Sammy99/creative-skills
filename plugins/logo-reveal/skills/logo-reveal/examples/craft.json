@@ -1,0 +1,13 @@
+{
+ "look": "craft",
+ "logo": "logo.svg",
+ "name": "Bean & Bay",
+ "line": "Small roaster",
+ "size": "1080x1920",
+ "face": "serif",
+ "media": [
+  "detail-1.jpg",
+  "detail-2.jpg",
+  "whole.jpg"
+ ]
+}

@@ -1,0 +1,50 @@
+# The seven looks
+
+"By hand" is for CapCut, Premiere or similar.
+
+## typed
+**Idea.** Someone is telling you a secret, one letter at a time. The break-up says "that is all you get".
+**Beats.** Type 1 to 2.4 s; letters scatter; question arrives with a giant faint copy of its last line behind it; shots 0.85 s each; title over the last shot.
+**By hand.** Typewriter text on black, 0.5 s pause, scatter-out animation. Duplicate the key word, scale to 300%, fade to 30%, place behind.
+
+## search
+**Idea.** Borrow a thing people do every day. Seeing a name typed teaches its spelling, and that is how they will look for it later.
+**Beats.** Pieces fly together into a bar over a blurred shot; name typed; pointer clicks; a quick burst of pictures; slower shots; torn-screen title; light leak.
+**Watch.** The bar is a plain invented one. Do not copy a real search engine's logo or page.
+**By hand.** Blur the first clip, draw a rounded outline, type-on text, animate a pointer in with ease, then cut six pictures at five frames each.
+
+## glimmer
+**Idea.** Withhold. Darkness makes a small light feel expensive.
+**Beats.** Light crosses the hook; one picture kept nearly black; the question blooms out of a glow; pictures open up; date.
+**Media.** Put the darkest, most mysterious picture first: a back, a doorway, a covered thing.
+**By hand.** Feathered mask keyframed over the text; first clip at 30% brightness rising to 55%.
+
+## call
+**Idea.** A phone call is the one message people answer at once, and it is addressed to them.
+**Beats.** 3 s of ringing with the first picture as the caller; the slider moves; whip; "Are you ready?" and a reply; shots 1.05 s each.
+**Words.** `name` is the caller, so it must sound right before "is calling…". `calling`, `slide` and `reply` can be translated.
+**By hand.** Blurred clip, round picture, name, a pill-shaped slider with a keyframed button, ringtone you may use, whip transition.
+
+## event
+**Idea.** Let the action do it. Shots stay longer (1.2 s) because the movement inside them is the show; the camera leans to pass the speed on.
+**Beats.** Question; name and host; shots with whips, leans and one torn screen; big closing words.
+**Media.** Action coming toward the camera, low angles, dust, smoke, crowds. `"lean": false` for calmer events.
+**By hand.** Rotate alternate clips 6 to 10 degrees and scale up to hide the corners; whip or zoom between; one split-screen glitch only.
+
+## three
+**Idea.** A countdown is a promise of something at zero, so zero must be good. Put the best picture straight after it.
+**Beats.** Question with a flare; 3, 2, 1 with the neighbours visible either side; slanted light opens each picture; title.
+**By hand.** Three numbers in one line, move the line one step per beat, scale the middle one up.
+
+## leader
+**Idea.** The countdown before old cinema films. Everyone reads it as "sit down, it is starting".
+**Beats.** `from` 10 to 3 (default 5) at `beat` seconds each (default 0.75); then the film. For a hall screen use `"from": 10, "beat": 1`, which is ten real seconds to get people seated.
+**By hand.** Circle, cross-lines, big number, a clock wipe once per number, dust and grain on top, a beep per number.
+
+## Five phone shots when there are no pictures
+Hold the phone upright, wipe the lens, stand near a window or go out in the late afternoon, four seconds each, no talking:
+1. A detail that hints at it (a handle, a string, a stack of chairs)
+2. The place, walking in through the door
+3. Hands doing the work
+4. A person from behind, looking at it
+5. The same person turning to the camera (put this one last)

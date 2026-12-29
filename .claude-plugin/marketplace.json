@@ -4,7 +4,7 @@
     "name": "K. Sammy"
   },
   "metadata": {
-    "description": "Five creative skills for Claude"
+    "description": "Nine creative skills for Claude"
   },
   "plugins": [
     {
@@ -35,6 +35,30 @@
       "name": "punchline-promo",
       "source": "./plugins/punchline-promo",
       "description": "Makes short promos: confident setup, sudden fail, cut to credits, clear message.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "logo-reveal",
+      "source": "./plugins/logo-reveal",
+      "description": "Turns an existing logo into a short animated film, in the look that suits the organisation.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "launch-teaser",
+      "source": "./plugins/launch-teaser",
+      "description": "Turns photos and clips into a coming-soon or event teaser that ends with what, when and where.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "portrait-reveal",
+      "source": "./plugins/portrait-reveal",
+      "description": "Draws a person in pencil from their photo, then turns the drawing into the real picture.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "skit-cuts",
+      "source": "./plugins/skit-cuts",
+      "description": "Writes, plans and edits short comedy skits from ordinary phone clips.",
       "version": "1.0.0"
     }
   ]
