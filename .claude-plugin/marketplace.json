@@ -64,19 +64,19 @@
     {
       "name": "login-scenes",
       "source": "./plugins/login-scenes",
-      "description": "Designs sign-in pages in three scenes: a lamp you switch on, a person who brings the form, and a calm one.",
+      "description": "Designs sign-in pages in four scenes: a lamp you switch on, a character who pushes the form into place, a person who brings it, and a calm one.",
       "version": "1.0.0"
     },
     {
       "name": "interface-motion",
       "source": "./plugins/interface-motion",
-      "description": "Adds the right movement to a site: arrivals, buttons, pop-ups, scrolling, day and night switch.",
+      "description": "Adds the right movement to a site: six page openings, arrivals, buttons, pop-ups, a sun that becomes a moon, and 12 principles shown moving.",
       "version": "1.0.0"
     },
     {
       "name": "story-website",
       "source": "./plugins/story-website",
-      "description": "Builds one-page sites carried by one changing shape, or by one person’s photo.",
+      "description": "Builds one-page sites carried by a face made of light, a person on a 3D stage, one changing shape, or one photo.",
       "version": "1.0.0"
     },
     {
@@ -94,13 +94,13 @@
     {
       "name": "step-teacher",
       "source": "./plugins/step-teacher",
-      "description": "Checks the facts and makes short captioned lessons, with a free voice if you need one.",
+      "description": "Checks the facts and makes short captioned lessons, or a 3D drive that goes from blocks to real in ten steps. Free voice if you need one.",
       "version": "1.0.0"
     },
     {
       "name": "morph-advert",
       "source": "./plugins/morph-advert",
-      "description": "Makes one-idea adverts: a shape that becomes your product, or a torn-paper collage.",
+      "description": "Makes one-idea adverts: a flat battery that becomes your 3D drink can, a shape that becomes your product, or a torn-paper collage.",
       "version": "1.0.0"
     },
     {

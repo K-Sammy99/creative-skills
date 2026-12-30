@@ -2,7 +2,7 @@
 
 | Trade or cause | Look | Change, or scraps |
 |---|---|---|
-| Energy drink, coffee | morph | battery, ball, can: "Running low?" |
+| Soft drink, energy drink, malt, canned coffee | drink | battery, ball, glass, can: "Running low?" |
 | Water, juice | morph | drop, glass, bottle: "One drop at a time" |
 | Headsets, quiet rooms | morph | noise, line, arch |
 | Phone, app | morph | noise, box, phone: "Too many papers?" |

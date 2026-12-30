@@ -2,7 +2,7 @@ Use the login-scenes skill.
 
 Design a sign-in page for: [name] - [what it is: school portal, hotel, church app, bank, club...]
 Who signs in, and how often: [members, pupils, staff, customers] - [daily / weekly / rarely]
-Scene: [lamp / helper / calm, or "choose the one that fits us and say why"]
+Scene: [lamp / pusher / helper / calm, or "choose the one that fits us and say why"]
 Greeting: [exact words, or "write three"]
 Boxes needed: [email or member number, password, one-time code, stay signed in]
 "Forgot password" goes to: [address, or "not ready"]

@@ -1,7 +1,7 @@
 {
   "name": "step-teacher",
-  "version": "1.0.0",
-  "description": "Checks the facts and makes short captioned lessons, with a free voice if you need one.",
+  "version": "1.1.0",
+  "description": "Checks the facts and makes short captioned lessons, or a 3D drive that goes from blocks to real in ten steps. Free voice if you need one.",
   "author": {
     "name": "K. Sammy"
   },

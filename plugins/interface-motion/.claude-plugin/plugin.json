@@ -1,7 +1,7 @@
 {
   "name": "interface-motion",
-  "version": "1.0.0",
-  "description": "Adds the right movement to a site: arrivals, buttons, pop-ups, scrolling, day and night switch.",
+  "version": "1.1.0",
+  "description": "Adds the right movement to a site: six page openings, arrivals, buttons, pop-ups, a sun that becomes a moon, and 12 principles shown moving.",
   "author": {
     "name": "K. Sammy"
   },

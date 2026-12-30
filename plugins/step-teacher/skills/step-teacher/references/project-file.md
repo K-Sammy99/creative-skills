@@ -8,6 +8,8 @@
   "end": {"title": "Teach one more person", "line": "Share this"} }
 ```
 
+In the script for `voice.py`, a `---` after the opening line starts step 1.
+
 ## `split`
 | Field | Meaning |
 |---|---|
@@ -30,7 +32,19 @@
 | `hook`, `pause`, `before`, `title`, `line` | Opening question; words at the second-last level (default "Most people stop here", `false` for none); words on the look back; final title and line |
 | `unit`, `seconds_each` | "Level", "Step", "Week"; time per picture |
 
-## Both
+## `drive`
+| Field | Meaning |
+|---|---|
+| `levels` | Ten steps, each `["Name", "short line"]`. Leave out to keep the film-making steps |
+| `hook`, `start`, `quote`, `quote_note`, `promise` | The opening: over the finished film; over the blocks; a lazy request that gets struck out; what is wrong with it; the promise |
+| `stop`, `same1`, `same2`, `later`, `title`, `line` | "Most people stop here"; the look back; the end and the action |
+| `accent` | Colour of the car |
+| `signs` | Six short words for the shop signs |
+| `seconds_each`, `quality` | Time per early step (1.55); sharpness of the 3D, 0.5 to 1 (0.75) |
+
+No media needed. About 31 seconds of film. Without a graphics card it takes about ten minutes to make.
+
+## All looks
 | Field | Meaning |
 |---|---|
 | `size` | `1080x1920` (default), `1920x1080`, `1080x1080`, or any even numbers |

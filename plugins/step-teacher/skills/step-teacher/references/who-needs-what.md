@@ -9,6 +9,8 @@
 | Agricultural officer | levels | photos by week | Compost, week 1 to 8 |
 | Computer trainer | split | tree, prompt | Folders, formulas, prompts |
 | Cook, baker, tailor, builder | levels | photos | Dough to loaf, cloth to dress |
+| Course, channel or class opener | drive | "Ten steps from rough to real" |
+| Design, film, coding or writing coach | drive | One named habit per step |
 | Designer, photographer | levels | versions | Poster from rough to finished |
 | HR, safety officer | split | compare | Lifting, phishing, fire doors |
 | Coach, gym | split | list | One movement, three checks |

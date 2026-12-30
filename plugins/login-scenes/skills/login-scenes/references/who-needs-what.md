@@ -9,7 +9,9 @@
 | Lighting, furniture, interiors | lamp | their own product | the product's name |
 | School portal, pupils | helper | head girl or boy, class teacher | "Good morning. Let's begin" |
 | University or youth association | helper | a student leader | "We saved your place" |
-| Gym, sports club | helper | a coach | "Ready when you are" |
+| Delivery, moving, building firm | pusher | a worker in their real uniform colours | "We'll do the heavy part" |
+| Start-up, agency, student app | pusher | a team member's look | "Nearly there. Hold on" |
+| Gym, sports club | helper or pusher | a coach | "Ready when you are" |
 | Shop loyalty scheme | helper | a real assistant | "Good to see you again" |
 | Creator, music fans | helper | the artist | "You made it" |
 | Bank, savings group, insurance | calm | none | "Your account, kept steady" |
@@ -22,6 +24,7 @@
 
 - **Cause and effect** (lamp): the visitor does something real and the page answers at once, so they feel in control.
 - **A face** (helper): people trust a place more easily when someone from it is there. Looking away during the password shows respect without a word of security talk.
+- **Weight** (pusher): pushing with the whole body shows effort made for the visitor. Without the lean and the planted feet it is only a figure next to a box.
 - **Stillness** (calm): when money or health is involved, surprises read as danger. One soft movement shows the page is alive, then stops.
 
 ## When there should be no scene

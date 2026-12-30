@@ -15,6 +15,16 @@
 | `product_colour` | Colour of the last shape; close to the product |
 | `seconds_each` | Time per shape, default 1.7 |
 
+## `drink`
+| Field | Meaning |
+|---|---|
+| `name`, `flavour` | On the can, when no label picture is given |
+| `media` | None, or one flat label picture |
+| `hook`, `problem`, `slogan`, `line` | Under the battery; the question; the answer (the ball becomes its full stop); the action |
+| `green`, `accent`, `paper` | Colour of the can and battery; the ball; the background after the splash |
+
+A drink cannot honestly promise energy, health or sleep unless the maker can prove it; "Running low?" with "Drink up" stays a mood.
+
 ## `collage`
 | Field | Meaning |
 |---|---|
@@ -23,7 +33,7 @@
 | `table` | Colour of the surface |
 | `seconds_each` | Time per piece, default 1.45 |
 
-## Both
+## All looks
 | Field | Meaning |
 |---|---|
 | `slogan`, `name`, `line` | The end. `line` is the action or address |

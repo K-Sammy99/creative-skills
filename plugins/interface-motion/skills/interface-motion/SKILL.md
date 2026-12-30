@@ -1,6 +1,6 @@
 ---
 name: interface-motion
-description: Adds well-judged movement to any website or app - scroll entrances, staggered lists, zoom-outs, stacking cards, counters, button hover effects, eight pop-up styles, a day and night switch and first-screen openings - as ready CSS and a small script with no libraries. Explains the 12 principles behind good interface motion and says which effect suits which brand. Use when someone wants animations, transitions, hover effects, scroll effects, pop-ups, modals, micro-interactions or a dark mode switch, says a site feels flat, dead or cheap, or asks why an animation feels wrong. Not for making a video.
+description: Adds well-judged movement to any website or app - scroll entrances, staggered lists, zoom-outs, stacking cards, counters, button hover effects, eight pop-up styles, a day and night switch whose sun breaks into grains and becomes the moon, and six page openings (tilted tiles, doors, colour block, fade and grow, falling letters, travelling title) - as ready CSS and a small script with no libraries. Shows the 12 principles behind good interface motion as moving examples and says which effect suits which brand. Use when someone wants animations, transitions, hover effects, scroll effects, pop-ups, modals, micro-interactions or a dark mode switch, says a site feels flat, dead or cheap, or asks why an animation feels wrong. Not for making a video.
 ---
 
 # Interface Motion
@@ -23,7 +23,7 @@ Movement on a page is an answer. It tells the visitor what is new, where it came
 | Children, food, toys | `pop`, `drop` | `b-bounce` | `spring` | bouncy |
 | Photography, travel, film | `zoom`, `data-zoom` | `b-glass` | `blur` | slow |
 
-What each effect does, when to use it and when to avoid it is in `references/effects.md`. The 12 principles, with how to use them to repair a movement that feels wrong, are in `references/principles.md`: read it when someone says "it feels off".
+What each effect does, when to use it and when to avoid it is in `references/effects.md`. The 12 principles, with how to use them to repair a movement that feels wrong, are in `references/principles.md`: read it when someone says "it feels off". `assets/principles.html` shows all twelve moving; open it to explain a choice to someone who does not know the words.
 
 ## 2. Add it
 
@@ -39,7 +39,7 @@ Copy `motion.css` and `motion.js` into the site and link both (`<link rel="style
 <dialog id="hours" data-pop="sheet" aria-labelledby="h">…<button data-close>Close</button></dialog>
 ```
 
-`assets/demo.html` shows every effect working; open it to compare, and copy from it. In React, Vue or another framework, keep the CSS and call `Motion.watch()` after new content appears. If the project already has a motion library, use that one and take only the choices and timings from here.
+Two bigger moments have a page of their own. `assets/openings.html` holds six ways to open a site; copy one section and its styles, never two. `assets/switch.html` is the large day and night switch: the icon breaks into grains, crosses over and rebuilds while the room changes light. `assets/demo.html` shows every other effect working; open it to compare, and copy from it. In React, Vue or another framework, keep the CSS and call `Motion.watch()` after new content appears. If the project already has a motion library, use that one and take only the choices and timings from here.
 
 ## 3. Rules that keep it good
 

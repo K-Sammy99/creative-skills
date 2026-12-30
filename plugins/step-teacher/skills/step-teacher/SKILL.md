@@ -1,6 +1,6 @@
 ---
 name: step-teacher
-description: Makes short teaching videos with captions and sound, in two looks - a split screen with the speaker below and clear animated cards above (tables, lists, do and don't, folder trees, typed prompts) that arrive as each word is spoken, and a level-up film where one thing improves step by step with a counter. Checks every fact first, writes the script, and can make a natural voice for free. Use for a tutorial, lesson, explainer, revision or exam video, how-to, training clip, tips video, step-by-step Reel or TikTok, before-and-after improvement, or when someone has a talking clip and wants it to teach better, for teachers, schools, churches, trainers, coaches, health workers and creators.
+description: Makes short teaching videos with captions and sound, in three looks - a split screen with the speaker below and clear animated cards above (tables, lists, do and don't, folder trees, typed prompts) that arrive as each word is spoken, a level-up film where one thing improves step by step with a counter, and a 3D drive where a street made of blocks becomes a real-looking night city in ten named steps. Checks every fact first, writes the script, and can make a natural voice for free. Use for a tutorial, lesson, explainer, revision or exam video, how-to, training clip, tips video, step-by-step Reel or TikTok, before-and-after improvement, or when someone has a talking clip and wants it to teach better, for teachers, schools, churches, trainers, coaches, health workers and creators.
 ---
 
 # Step Teacher
@@ -25,6 +25,8 @@ AI-made clips often look like teaching but say nothing: scrambled words on the b
 | `split` | A face to trust, a board to read | Lessons, rules, tools, health advice, sermons in three points, staff training |
 | `levels` | People stay to see the last level | Craft, cooking, design, building, editing, revision techniques: anything that visibly improves |
 
+| `drive` | Show the finished thing, drop back to blocks, then earn it step by step: ten steps, ten visible jumps | Ten-step lists about quality: design, film, code, writing, craft, study, business. Course and channel openers |
+
 More matches are in `references/who-needs-what.md`.
 
 ## 3. Write it
@@ -33,6 +35,8 @@ More matches are in `references/who-needs-what.md`.
 - Hook in the first 2 seconds: the result, not "Hello, today we will".
 - One example carried through all the steps. Short sentences a listener can follow once.
 - Last step: the whole lesson again in one short list. Then one request, such as "Save this for your exam".
+
+For `drive`: each step is one or two words plus a short plain line. The picture shows a street, so the words carry your subject. The street gains shapes, colour, shadows, surfaces, life, golden light, rain and neon, weight, impact, slow motion, in that order; write steps that match ("Colour" for a first choice, "Impact" for the boldest). If your ten steps fight the picture, use `levels` with your own photos.
 
 Pick the card from the content: `tables` for before and after data, `compare` for do and don't, `list` for steps, `tree` for folders or structure, `prompt` for something to type.
 

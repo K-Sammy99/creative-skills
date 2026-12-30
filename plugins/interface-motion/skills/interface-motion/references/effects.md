@@ -42,5 +42,16 @@ Never open a pop-up on arrival, and never open one on top of another.
 ## First screen
 `m-tiles` tilted pictures land one by one (portfolio, shop). `m-pull` the picture pulls back (travel, hotel). `m-colour` a block of brand colour lifts off (launch, agency). One second at most, and the headline is readable from the start.
 
+Bigger openings, in `openings.html`:
+
+| Opening | What it says | Use for |
+|---|---|---|
+| Tilted tiles | "Look at all we have" | Shops, portfolios, kits, menus |
+| Doors | "Come in" | Hotels, venues, collections, exhibitions |
+| Colour block | "This is our colour", then the photo | Launches, agencies, sports teams |
+| Fade and grow | "Take a breath" | Quiet brands, food, travel |
+| Letters drop | "Remember this name" | One short word: a band, a product, a theme |
+| Title travels | The big title flies to the corner and becomes the menu | Personal sites, magazines, speakers |
+
 ## Day and night
-`<label class="m-sky"><input type="checkbox" role="switch" aria-label="Night mode"><i></i><b></b></label>` sets `data-night="1"` on the page. Give your colours a second set under `:root[data-night="1"]`. Suits reading, weather, travel, prayer times and children; for a bank or a dashboard use a plain switch.
+`<label class="m-sky"><input type="checkbox" role="switch" aria-label="Night mode"><i></i><b></b></label>` sets `data-night="1"` on the page. Give your colours a second set under `:root[data-night="1"]`. Suits reading, weather, travel, prayer times and children; for a bank or a dashboard use a plain switch. The large one in `switch.html` breaks the sun into grains that become the moon; use it once, where changing the light is the point: a sleep, reading or prayer app, a lighting shop, a settings page.

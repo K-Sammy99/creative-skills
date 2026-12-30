@@ -1,7 +1,7 @@
 {
   "name": "login-scenes",
-  "version": "1.0.0",
-  "description": "Designs sign-in pages in three scenes: a lamp you switch on, a person who brings the form, and a calm one.",
+  "version": "1.1.0",
+  "description": "Designs sign-in pages in four scenes: a lamp you switch on, a character who pushes the form into place, a person who brings it, and a calm one.",
   "author": {
     "name": "K. Sammy"
   },

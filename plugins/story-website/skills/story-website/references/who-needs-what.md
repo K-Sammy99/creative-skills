@@ -4,6 +4,9 @@
 |---|---|---|
 | Youth or community association | shape story | sphere, network, heart, the association's name |
 | Charity, relief fund | shape story | scatter, network, heart, `image:` map of the country |
+| Eye care, clinic, medical research | face of light | a patient or volunteer who agreed; points: finding, trusted person, visit |
+| Memorial, missing-family or heritage project | face of light | the person honoured, with the family's yes |
+| Creative director, studio, event host | stage | full-length photo, strong clothes, one light direction |
 | Clinic, health campaign | shape story | sphere, wave (a pulse), heart, word |
 | Science, laboratory, data, AI | shape story | scatter, network, sphere, logo |
 | School, scholarship fund | shape story | scatter, `image:` book, network, motto word |
