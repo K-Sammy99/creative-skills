@@ -50,10 +50,11 @@ def media(item, base, tmp, i, secs, fps, notes):
         m.update(video=True, frames=len(fr), length=len(fr) / fps, w=w, h=h, dir=d.name, sound=sound, path=str(p), start=start)
         faces = [str(fr[int((len(fr) - 1) * k)]) for k in (.5, .85, .2, 1)]
     elif ext in PICTURE:
-        try: im = ImageOps.exif_transpose(Image.open(p)).convert("RGB")
+        try:
+            im = ImageOps.exif_transpose(Image.open(p)); clear = im.mode in ("RGBA", "LA", "PA") or "transparency" in im.info; im = im.convert("RGBA" if clear else "RGB"); clear = clear and im.getchannel("A").getextrema()[0] < 250; im = im if clear else im.convert("RGB")
         except Exception as e: die(f"cannot open {p.name} ({e}); save it as JPG or PNG")
         if min(im.size) < 500: notes.append(f"{p.name} is only {im.size[0]}x{im.size[1]} px and will look soft")
-        im.thumbnail((2400, 2400), Image.LANCZOS); im.save(d / "00001.jpg", quality=93); m.update(video=False, frames=1, w=im.size[0], h=im.size[1], dir=d.name); faces = [str(d / "00001.jpg")]
+        im.thumbnail((2400, 9000), Image.LANCZOS); name = "00001.png" if clear else "00001.jpg"; im.save(d / name, quality=93); m.update(video=False, frames=1, w=im.size[0], h=im.size[1], dir=d.name, clear=clear); faces = [str(d / name)]
     else: die(f"{p.name}: use JPG, PNG, WEBP, MP4, MOV or WEBM")
     seen = next(filter(None, map(face, faces)), None); m["face"] = m.get("face", bool(seen)); m.setdefault("focus", seen or [.5, .5])
     return m
@@ -114,12 +115,14 @@ def mix(cfg, info, base, tmp, out):
     d = info["d"]; own = cfg.get("sound", True); cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{tmp}/silent.mp4"]; parts = []; n = 1
     if own is not False:
         sys.path.insert(0, str(HERE)); import sound
-        custom = isinstance(own, str); level = cfg.get("music_level", info["level"])
+        custom = isinstance(own, str); level = cfg.get("music_level", info["level"] * (.4 if cfg.get("voice") else 1))
         sound.make(f"{tmp}/fx.wav", d, "none" if custom else cfg.get("music", info["music"]), info["cues"], level); cmd += ["-i", f"{tmp}/fx.wav"]; parts.append(f"[{n}:a]volume={.9 if not custom else .6}[a{n}]"); n += 1
         if custom:
             f = base / own
             if not f.exists(): die(f"sound file not found: {own}")
             cmd += ["-ss", str(cfg.get("sound_start", 0)), "-i", str(f)]; parts.append(f"[{n}:a]aresample=44100,atrim=0:{d},afade=t=out:st={max(0, d - .8)}:d=0.8,volume={level}[a{n}]"); n += 1
+    if cfg.get("voice"):
+        f = base / cfg["voice"]; ms = int(cfg.get("voice_at", 0) * 1000); cmd += ["-i", str(f)]; parts.append(f"[{n}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume=2.2[a{n}]"); n += 1
     for c in info["clips"]:
         m = cfg["media"][c["i"]]
         if m.get("sound"):
@@ -153,6 +156,15 @@ def main():
             f = base / cfg["logo"]
             if not f.exists(): die(f"logo not found: {cfg['logo']}")
             cfg["logo"], n = logo_png(f, tmp / "logo.png"); n and notes.append(n)
+        if cfg.get("wordmark"):
+            f = base / cfg["wordmark"]
+            if not f.exists(): die(f"wordmark not found: {cfg['wordmark']}")
+            shutil.copy(f, tmp / "wordmark.png"); cfg["wordmark"] = "wordmark.png"
+        if cfg.get("voice") and not (base / cfg["voice"]).exists(): die(f"voice file not found: {cfg['voice']}")
+        if isinstance(cfg.get("words"), str):
+            f = base / cfg["words"]
+            if not f.exists(): die(f"word timing file not found: {cfg['words']}; make it with scripts/voice.py")
+            j = json.loads(f.read_text(encoding="utf-8")); cfg["words"], cfg["word_steps"], cfg["voice_seconds"] = j["words"], j.get("steps", []), j["seconds"]
         if cfg.get("font"):
             f = base / cfg["font"]
             if not f.exists(): die(f"font not found: {cfg['font']}")

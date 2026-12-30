@@ -1,7 +1,7 @@
 {
   "name": "logo-reveal",
-  "version": "1.0.0",
-  "description": "Turns an existing logo into a short animated film, in the look that suits the organisation.",
+  "version": "1.1.0",
+  "description": "Turns the logo you have into a short film. Eight looks, matched to your kind of organisation.",
   "author": {
     "name": "K. Sammy"
   },

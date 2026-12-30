@@ -1,0 +1,31 @@
+{
+ "look": "morph",
+ "media": [
+  "media/headset-blue.webp",
+  "media/headset-sand.webp"
+ ],
+ "paper": "#ffd21f",
+ "product_colour": "#1f2f4d",
+ "shapes": [
+  {
+   "shape": "noise",
+   "text": "Too much noise?",
+   "colour": "#e4002b"
+  },
+  {
+   "shape": "line",
+   "text": "Breathe."
+  },
+  {
+   "shape": "arch",
+   "text": "Put this on."
+  }
+ ],
+ "papers": [
+  "#9db8e8",
+  "#ecd9ba"
+ ],
+ "slogan": "Hear only what matters",
+ "name": "Studio Headset",
+ "line": "Two colours"
+}

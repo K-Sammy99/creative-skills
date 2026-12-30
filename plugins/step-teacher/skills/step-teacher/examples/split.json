@@ -1,0 +1,266 @@
+{
+ "look": "split",
+ "media": [
+  {
+   "src": "media/teacher.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  }
+ ],
+ "voice": "media/lesson.m4a",
+ "words": "media/lesson.json",
+ "accent": "#4da3ff",
+ "keys": [
+  "one",
+  "value.",
+  "whole",
+  "key.",
+  "own",
+  "student",
+  "course",
+  "tutor"
+ ],
+ "split": 0.57,
+ "hook": "A clean database in 3 steps",
+ "steps": [
+  {
+   "chip": "1NF",
+   "title": "One value in each cell",
+   "sub": "Split any cell that holds a list.",
+   "card": {
+    "type": "tables",
+    "items": [
+     {
+      "title": "Before",
+      "tone": "bad",
+      "head": [
+       "Student",
+       "Name",
+       "Courses"
+      ],
+      "rows": [
+       [
+        "S001",
+        "Ava",
+        "Math, CS"
+       ],
+       [
+        "S002",
+        "Liam",
+        "Biology"
+       ],
+       [
+        "S003",
+        "Noah",
+        "Art"
+       ]
+      ],
+      "hot": [
+       [
+        0,
+        2
+       ]
+      ],
+      "at": "Every"
+     },
+     {
+      "title": "1NF",
+      "tone": "good",
+      "head": [
+       "Student",
+       "Name",
+       "Course"
+      ],
+      "rows": [
+       [
+        "S001",
+        "Ava",
+        "Math"
+       ],
+       [
+        "S001",
+        "Ava",
+        "CS"
+       ],
+       [
+        "S002",
+        "Liam",
+        "Biology"
+       ],
+       [
+        "S003",
+        "Noah",
+        "Art"
+       ]
+      ],
+      "hot": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "at": "becomes"
+     }
+    ]
+   }
+  },
+  {
+   "chip": "2NF",
+   "title": "Depend on the whole key",
+   "sub": "Key here: student + course together.",
+   "card": {
+    "type": "tables",
+    "items": [
+     {
+      "title": "Students",
+      "tone": "good",
+      "head": [
+       "Student",
+       "Name"
+      ],
+      "rows": [
+       [
+        "S001",
+        "Ava"
+       ],
+       [
+        "S002",
+        "Liam"
+       ],
+       [
+        "S003",
+        "Noah"
+       ]
+      ],
+      "hot": [
+       [
+        -1,
+        1
+       ]
+      ],
+      "at": "names"
+     },
+     {
+      "title": "Enrolments",
+      "tone": "info",
+      "head": [
+       "Student",
+       "Course"
+      ],
+      "rows": [
+       [
+        "S001",
+        "Math"
+       ],
+       [
+        "S001",
+        "CS"
+       ],
+       [
+        "S002",
+        "Biology"
+       ],
+       [
+        "S003",
+        "Art"
+       ]
+      ],
+      "at": "Every"
+     }
+    ]
+   }
+  },
+  {
+   "chip": "3NF",
+   "title": "Nothing but the key",
+   "sub": "The office depends on the tutor, so it moves out.",
+   "card": {
+    "type": "tables",
+    "items": [
+     {
+      "title": "Students",
+      "tone": "info",
+      "head": [
+       "Student",
+       "Name",
+       "Tutor"
+      ],
+      "rows": [
+       [
+        "S001",
+        "Ava",
+        "T1"
+       ],
+       [
+        "S002",
+        "Liam",
+        "T2"
+       ],
+       [
+        "S003",
+        "Noah",
+        "T1"
+       ]
+      ],
+      "at": "column"
+     },
+     {
+      "title": "Tutors",
+      "tone": "good",
+      "head": [
+       "Tutor",
+       "Office"
+      ],
+      "rows": [
+       [
+        "T1",
+        "Room 4"
+       ],
+       [
+        "T2",
+        "Room 9"
+       ]
+      ],
+      "hot": [
+       [
+        -1,
+        1
+       ]
+      ],
+      "at": "tutors"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Remember it like this",
+   "card": {
+    "type": "list",
+    "items": [
+     {
+      "text": "1NF: one value per cell",
+      "at": "One"
+     },
+     {
+      "text": "2NF: the whole key",
+      "at": "whole"
+     },
+     {
+      "text": "3NF: nothing but the key",
+      "at": "Nothing"
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "title": "Save this for your next exam",
+  "line": "Share it with a classmate"
+ }
+}

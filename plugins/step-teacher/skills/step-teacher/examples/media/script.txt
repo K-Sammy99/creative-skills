@@ -1,0 +1,19 @@
+One messy table. Three small fixes. A clean database.
+---
+Step one. 1NF|First_normal_form.
+Every cell holds one value.
+"Math,_CS"|Math_and_C_S in one cell becomes two rows.
+Now the student and the course together find each row.
+---
+Step two. 2NF|Second_normal_form.
+Every other column must depend on the whole key.
+A name depends only on the student, not the course.
+So names move to their own table.
+---
+Step three. 3NF|Third_normal_form.
+No column may depend on another ordinary column.
+An office belongs to the tutor, not the student.
+So tutors get their own table too.
+---
+One value per cell. The whole key. Nothing but the key.
+Save this for your next exam.

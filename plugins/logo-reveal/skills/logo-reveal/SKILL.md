@@ -1,6 +1,6 @@
 ---
 name: logo-reveal
-description: Turns any existing logo into a short animated logo reveal video with sound, in seven looks (a cloth pulled off a stage, a glint of light, a slim beam, a cube over a phone, neon outlines, product close-ups, and rings that lock together), and picks the look that suits the organisation. Use for a logo animation, logo intro or outro, logo sting, ident, brand or rebrand reveal, unveiling, channel opener or end card, for a school, church, club, charity, shop, firm, app, band, government office or any other group, or when someone sends a logo and says make it move. Not for drawing a new logo.
+description: Turns any existing logo into a short animated logo reveal video with sound, in eight looks (a cloth pulled off a stage, a glint of light, a slim beam, a cube over a phone, neon outlines, product close-ups, rings that lock together, and a fixed logo while the world behind it changes from clothes to places to paper), and picks the look that suits the organisation. Use for a logo animation, logo intro or outro, logo sting, ident, brand or rebrand reveal, unveiling, channel opener or end card, for a school, church, club, charity, shop, firm, app, band, government office or any other group, or when someone sends a logo and says make it move. Not for drawing a new logo.
 ---
 
 # Logo Reveal
@@ -17,6 +17,7 @@ You need the real file. Never redraw a logo from memory or from its name, and ne
 | A white or one-colour version, if they have one | For the looks on black (beam, neon) |
 | Exact name, and one short line or web address if wanted | Copy it letter for letter |
 | Brand colour code, if known | Otherwise it is measured from the logo |
+| For `world`: up to 8 photos of the real places, clothes and things that carry the logo; clear-background photos of a plain shirt or bag work too | They are the worlds behind the logo |
 | For `craft` only: 2 to 4 close-up photos or clips of the real product or tool | The look is built from them |
 
 Ask once for whatever is missing. While waiting, show the look with a clearly labelled stand-in so they can judge the movement.
@@ -34,6 +35,7 @@ Read `references/who-needs-what.md` for the full match of organisation, logo typ
 | `neon` | Electric edges trace the logo, then it fills with colour | Night, energy | Clubs, music, games, drinks, street food |
 | `craft` | Close-ups in moving light, one breath of black, the logo | Skill, quality | Makers, studios, coffee, instruments, watches, salons |
 | `gear` | Rings and a toothed wheel lock the logo in place | Precision, reliability | Engineering, factories, garages, builders, technical colleges |
+| `world` | The logo never moves while clothes, places, tiles and light change behind it | "They are everywhere", confident | New identities, merchandise, clubs, associations, brands with things to show |
 
 Say which look you chose and why in one sentence. Offer a second only if it is a close call. If the person names a look, use it.
 
@@ -56,7 +58,7 @@ If the person would rather build it by hand in CapCut or another editor, give th
 
 - The final logo matches the file they sent: colours, proportions, spelling. Stretching or recolouring is a mistake, unless a white version was needed on black; then say so.
 - Logo and name can be read for at least 1.5 seconds, on a phone, at arm's length.
-- Nothing flashes more than three times in one second. Do not speed `neon` up.
+- Nothing flashes more than three times in one second. Do not speed `neon` up, or set `world` below 0.36 s a picture.
 - Watch once with the sound off and once with it on. The music and effects are original and free to use. If you cannot hear audio, say it was measured, not listened to.
 
 Hand over the film, one line on why this look fits, and one suggestion for where to use it.

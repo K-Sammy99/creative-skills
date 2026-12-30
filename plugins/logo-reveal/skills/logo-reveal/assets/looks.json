@@ -1,9 +1,36 @@
 {
- "unveil": {"logo": true},
- "glint": {"logo": true},
- "beam": {"logo": true},
- "device": {"logo": true},
- "neon": {"logo": true},
- "craft": {"logo": true, "media": [2, 4], "seconds": 3},
- "gear": {"logo": true}
+ "unveil": {
+  "logo": true
+ },
+ "glint": {
+  "logo": true
+ },
+ "beam": {
+  "logo": true
+ },
+ "device": {
+  "logo": true
+ },
+ "neon": {
+  "logo": true
+ },
+ "craft": {
+  "logo": true,
+  "media": [
+   2,
+   4
+  ],
+  "seconds": 3
+ },
+ "gear": {
+  "logo": true
+ },
+ "world": {
+  "logo": true,
+  "media": [
+   0,
+   8
+  ],
+  "seconds": 3
+ }
 }

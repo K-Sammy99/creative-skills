@@ -1,0 +1,10 @@
+{
+ "look": "tiles",
+ "brand": "#9db8e8",
+ "brand2": "#ecd9ba",
+ "media": [
+  "media/headset-blue.webp",
+  "media/headset-sand.webp"
+ ],
+ "seconds": 8
+}

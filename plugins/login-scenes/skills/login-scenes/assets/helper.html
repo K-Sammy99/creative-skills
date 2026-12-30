@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign in: Corner Club</title><link rel="icon" href="data:,"><link rel="stylesheet" href="login.css"><style>
+/* Swap img/helper.webp for a clear-background photo of a real member of your team, from the chest up with hands in front, 1000 px wide or more. */
+:root{--paper:#f28a1e;--card:#ffffff;--ink:#1c1712;--soft:#5d534a;--line:#cfc6bd;--go:#1c1712;--go-ink:#ffffff;--bad:#c4222f}
+body{background:var(--paper);color:var(--ink);overflow:hidden auto}
+.stage{min-height:100dvh;display:grid;grid-template-columns:1fr minmax(0,430px) 1fr;align-items:end;overflow:hidden;position:relative}
+.words{align-self:center;padding:0 3vw 0 5vw}.words b{font:900 clamp(40px,5.4vw,86px)/.96 Out;display:block;text-wrap:balance}.words span{display:block;margin-top:14px;font-size:20px;max-width:18em}
+.duo{position:relative;display:grid;justify-items:center;padding:0 0 5vh;animation:walk 1.9s cubic-bezier(.25,.6,.35,1) both}
+.man{width:min(100%,430px);aspect-ratio:1083/769;margin-bottom:-44px;overflow:hidden;animation:bob .38s ease-in-out 5 alternate}
+.man img{width:100%;height:auto;display:block;transform-origin:50% 90%;transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.login{position:relative;box-shadow:0 26px 60px rgba(70,30,0,.32);animation:land .55s 1.75s cubic-bezier(.3,1.8,.5,1) both}
+@keyframes walk{from{transform:translateX(calc(50vw + 60%))}}@keyframes bob{from{transform:translateY(0) rotate(-1.4deg)}to{transform:translateY(-14px) rotate(1.4deg)}}@keyframes land{from{transform:rotate(-2.4deg)}40%{transform:translateY(10px) rotate(1deg)}to{transform:none}}
+/* He ducks while a password is typed, shakes his head at a mistake and jumps when it works. */
+.hide .man img{transform:translateY(101%)}.wrong .man img{animation:no .5s}.right .man img{animation:yes .6s 2}@keyframes no{25%{transform:translateX(-4%) rotate(-3deg)}50%{transform:translateX(4%) rotate(3deg)}75%{transform:translateX(-3%) rotate(-2deg)}}@keyframes yes{50%{transform:translateY(-6%)}}
+@media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr);align-content:end;justify-items:center;padding:0 20px}.words{padding:26px 0 8px;text-align:center}.words b{font-size:38px}.words span{display:none}.duo{width:100%;padding-bottom:26px}.man{width:min(96%,400px,44dvh);margin-bottom:-34px}}
+@media(max-height:760px){.man{width:300px}}
+@media(prefers-reduced-motion:reduce){.duo,.man,.login{animation:none}.hide .man img{transform:none}}</style></head><body>
+<main class="stage"><div class="words"><b>We saved your place.</b><span>Sign in and pick up where you stopped.</span></div>
+<div class="duo"><div class="man"><img src="img/helper.webp" alt="" width="1083" height="769"></div><form class="login" aria-labelledby="t"><h1 id="t">Good to see you</h1><p>Sign in to Corner Club.</p>
+<label for="email">Email</label><div class="box"><input id="email" name="email" type="email" autocomplete="username" inputmode="email" aria-describedby="email-err" required></div><p class="err" id="email-err" role="alert"></p>
+<label for="password">Password</label><div class="box"><input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-err" required><button class="eye" type="button" aria-pressed="false" aria-label="Show or hide the password">Show</button></div><p class="err" id="password-err" role="alert"></p>
+<div class="row"><label><input type="checkbox" id="remember" name="remember"> Stay signed in</label><a href="#forgot">Forgot password?</a></div>
+<button class="go">Sign in</button><p class="say" role="status"></p></form></div></main>
+<script>const B = document.body; B.addEventListener('login', e => { const n = e.detail; if (n === 'hide') B.classList.add('hide'); if (n === 'show') B.classList.remove('hide'); if (n === 'wrong' || n === 'right') { B.classList.remove('hide', 'wrong', 'right'); void B.offsetWidth; B.classList.add(n) } })</script><script src="login.js"></script></body></html>

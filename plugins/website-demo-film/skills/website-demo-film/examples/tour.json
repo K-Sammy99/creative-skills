@@ -1,0 +1,31 @@
+{
+ "look": "tour",
+ "name": "PORCIA",
+ "brand": "#0f7b72",
+ "accent": "#8fe3d3",
+ "hook": "Group project coming up?",
+ "tagline": "From blank page to finished project, together.",
+ "url": "porcia-projects.vercel.app",
+ "question": "What is your next project?",
+ "media": [
+  {
+   "src": "media/laptop.webp",
+   "labels": [
+    "Start here",
+    "Three simple steps",
+    "Everything you need",
+    "Any field, any level"
+   ],
+   "scroll": 0.93
+  },
+  {
+   "src": "media/phone.webp",
+   "labels": [
+    "In your pocket",
+    "Step by step",
+    "Interview ready"
+   ],
+   "header": 65
+  }
+ ]
+}

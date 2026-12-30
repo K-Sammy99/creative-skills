@@ -1,0 +1,10 @@
+{
+  "name": "morph-advert",
+  "version": "1.0.0",
+  "description": "Makes one-idea adverts: a shape that becomes your product, or a torn-paper collage.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "step-teacher",
+  "version": "1.0.0",
+  "description": "Checks the facts and makes short captioned lessons, with a free voice if you need one.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

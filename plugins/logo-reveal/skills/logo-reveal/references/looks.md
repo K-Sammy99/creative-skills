@@ -48,5 +48,13 @@ Times are from the start of the film. "By hand" is for CapCut, Premiere, After E
 **Watch.** Name the trade in `line`; cogs alone could be any factory.
 **By hand.** Ring and cog pictures with clear backgrounds, each spinning at its own speed and stopping within half a second of each other, logo scales in with a spin, shake and flash on the lock.
 
+## world
+**Idea.** One thing stays still while everything else changes, so the eye keeps returning to it. By the end the logo feels as if it has always been there.
+**Beats.** 0.5 s of plain paper; a new world about every half second, the logo locked to the same spot and size; then calm: the plain logo grows, name and line under it.
+**Media.** 0 to 8 photos or clips. Clear-background pictures of clothes and bags get the logo printed on them; other photos fill the screen behind it. Paper, construction lines, tiles, brand colour, night and outlined names fill the gaps by themselves.
+**Settings.** `order` mixes them by hand: numbers are your media, words are `paper`, `lines`, `brand`, `tile`, `night`, `outline`. In a media item: `mark` is where on the shirt the logo sits (`[0.5, 0.42]`), `logo` its size there, `badge: false` for no light disc behind it, `dark` how much to dim a photo.
+**Watch.** This shows how things *could* look. If the shirts do not exist yet, say "preview". Do not jump between black and white pictures again and again; it flashes.
+**By hand.** Lock the logo on the top layer, put clips under it, cut them every 12 to 15 frames on the beat.
+
 ## Sound
 Every look has a hit exactly when the logo is complete. If you replace the music (`"sound": "track.mp3"`), slide it with `sound_start` until its strongest beat falls there. Use only music the person owns or has licensed.

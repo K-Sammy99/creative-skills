@@ -9,7 +9,7 @@ A small JSON file. Paths are relative to it.
 
 | Field | Meaning |
 |---|---|
-| `look` | `unveil`, `glint`, `beam`, `device`, `neon`, `craft`, `gear` |
+| `look` | `unveil`, `glint`, `beam`, `device`, `neon`, `craft`, `gear`, `world` |
 | `logo` | SVG, or PNG/JPG. Flat backgrounds are removed |
 | `name`, `line` | Name under the logo, and one short line or address. Both optional |
 | `brand`, `accent` | Colours as `#rrggbb`. Measured from the logo when left out |
@@ -19,8 +19,12 @@ A small JSON file. Paths are relative to it.
 | `cloth`, `backdrop`, `rim` | `unveil` and `gear` only (`backdrop` also for `craft`) |
 | `colour` | `craft`: `true` keeps the photos in full colour |
 | `exit` | `true` ends by breaking the picture into dust |
+| `wordmark` | The brand's own name artwork as a PNG, used in place of typed letters (`unveil`, `world`) |
+| `date` | A small date label under the name (`unveil`) |
+| `order`, `logo_size`, `seconds_each` | `world` only; see `looks.md` |
 | `size` | `1080x1920` (default), `1920x1080`, `1080x1080`, or any even numbers |
 | `sound` | `true` (default), `false`, or an audio file. With a file the made music stops and the effects stay |
+| `voice`, `voice_at` | A voice recording over the film, and the second it starts |
 | `sound_start` | Second to start that file from |
 | `music` | `heroic`, `groove`, `bright`, `ambient`, `tension`, `elegant` or `none` |
 | `music_level` | 0 to 1.5 |

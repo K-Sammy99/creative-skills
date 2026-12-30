@@ -1,0 +1,10 @@
+{
+  "name": "login-scenes",
+  "version": "1.0.0",
+  "description": "Designs sign-in pages in three scenes: a lamp you switch on, a person who brings the form, and a calm one.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

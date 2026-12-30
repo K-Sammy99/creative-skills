@@ -1,0 +1,10 @@
+{
+  "name": "website-demo-film",
+  "version": "1.0.0",
+  "description": "Films your real website on a laptop, a tablet and a phone, ending on the address.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

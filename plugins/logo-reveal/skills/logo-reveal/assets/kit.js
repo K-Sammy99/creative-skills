@@ -39,7 +39,7 @@ function letters(b, k, x, y, lh = 1.05) { const out = []; setFont(b.px, k); b.L.
 
 // ---- photos and clips
 const M = C.media || []; const still = {};
-const frameSrc = (i, n) => `${M[i].dir}/${String(n + 1).padStart(5, '0')}.jpg`; const cache = new Map;
+const frameSrc = (i, n) => `${M[i].dir}/${String(n + 1).padStart(5, '0')}.${M[i].clear ? 'png' : 'jpg'}`; const cache = new Map;
 async function frame(i, t) { const m = M[i], n = m.video ? cl(Math.floor(t * C.fps), 0, m.frames - 1) : 0, k = i + '/' + n; if (!cache.has(k)) { cache.set(k, await load(frameSrc(i, n))); if (m.video) for (const q of [...cache.keys()].filter(q => q.startsWith(i + '/')).slice(0, -3)) cache.delete(q) } return cache.get(k) }
 const NEED = new Map; let WANT = [];
 /** Draw media i filling the box. s zoom, dx/dy shift (fraction), r tilt, blur, grade: dark 0..1, tone. Call want() for the same (i,t) first. */
@@ -67,5 +67,7 @@ const SNAP = canvas(W, H), snap = () => { SNAP.getContext('2d').drawImage(cv, 0,
 /** Red and cyan ghosts with torn strips. k 0..1 */
 function glitch(k, t, y0 = 0, y1 = H) { if (k <= 0) return; const s = snap(), f = Math.floor(t * 18); add(() => { }); for (let i = 0; i < 14; i++) { const y = y0 + rnd(i, f) * (y1 - y0), h = (y1 - y0) * (.02 + .07 * rnd(i, f + 9)), dx = (rnd(i, f + 3) - .5) * W * .22 * k; X.drawImage(s, 0, y, W, h, dx, y, W, h) } X.save(); X.globalCompositeOperation = 'lighter'; X.globalAlpha = .35 * k; X.filter = 'hue-rotate(160deg) saturate(3)'; X.drawImage(s, 0, y0, W, y1 - y0, W * .015 * k, y0, W, y1 - y0); X.restore() }
 
+/** Draw media i whole (never cropped) inside a box centred on x, y. */
+function whole(i, x, y, w, h, o = {}) { const im = NEED.get(i); if (!im) return; const k = Math.min(w / im.width, h / im.height) * (o.s || 1), a = im.width * k, b = im.height * k; X.save(); X.globalAlpha *= o.a ?? 1; X.imageSmoothingQuality = 'high'; if (o.shadow) { X.shadowColor = 'rgba(0,0,0,.45)'; X.shadowBlur = o.shadow; X.shadowOffsetY = o.shadow * .5 } if (o.blur) X.filter = `blur(${o.blur}px)`; X.translate(x, y); o.r && X.rotate(o.r); X.drawImage(im, -a / 2, -b / 2, a, b); X.restore() }
 /** Start: set window.DURATION, then boot(draw, prepare). draw(t) is called for each moment. */
 async function boot(draw, plan) { window.seek = async t => { WANT = []; NEED.clear(); plan && plan(t); for (const [i, q] of WANT) { const im = await frame(i, q); NEED.set(i + '@' + q.toFixed(4), im); NEED.set(i, im) } clear(C.black || '#000'); await draw(t) }; await window.seek(0); window.READY = true }

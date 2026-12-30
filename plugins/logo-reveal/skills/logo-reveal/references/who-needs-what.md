@@ -43,11 +43,12 @@ Wide logos: put only the symbol in the round looks (`unveil`, `gear`, `device`) 
 | Event or conference | `unveil` | `neon` | You had to be there | Opening on the big screen |
 | Wedding, family | `beam` | `unveil` | Intimate | Invitation, monogram |
 
-Not listed? Ask two questions. *Is the moment an occasion or a habit?* Occasion: `unveil`. Habit: `glint`. *What proves they are good?* What they make: `craft`. How it runs: `gear`. The screen it lives on: `device`. The crowd: `neon`. Their restraint: `beam`.
+Not listed? Ask two questions. *Is the moment an occasion or a habit?* Occasion: `unveil`. Habit: `glint`. *What proves they are good?* What they make: `craft`. How it runs: `gear`. The screen it lives on: `device`. The crowd: `neon`. Their restraint: `beam`. The many places people meet them: `world`.
 
 ## 3. The moment can overrule the sector
 
 - **Rebrand or anniversary:** `unveil`, whoever it is. A cloth only makes sense when something is new.
+- **New identity with merchandise or many branches:** `world`. It shows the logo living on real things.
 - **Every week, on every video:** `glint` or `beam`, under 4 seconds. A long reveal is a treat once and a tax after that.
 - **Sad or serious news:** `beam`, `"music": "ambient"`, no name animation tricks. Never `neon`.
 - **Big hall screen:** `unveil` or `gear`, wide, with `"hold": 4`.

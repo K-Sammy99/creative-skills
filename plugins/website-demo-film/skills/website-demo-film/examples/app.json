@@ -1,0 +1,30 @@
+{
+ "look": "app",
+ "name": "PORCIA",
+ "brand": "#123c69",
+ "accent": "#ffd166",
+ "hook": "Every project starts blank",
+ "tagline": "Free for students, teams and professionals",
+ "url": "porcia-projects.vercel.app",
+ "numbers": [
+  {
+   "to": 3,
+   "label": "steps, alone or together"
+  },
+  {
+   "to": 15,
+   "before": "Up to ",
+   "label": "people in a team"
+  },
+  {
+   "to": 10,
+   "label": "fields, or add your own"
+  }
+ ],
+ "media": [
+  {
+   "src": "media/phone.webp",
+   "header": 65
+  }
+ ]
+}

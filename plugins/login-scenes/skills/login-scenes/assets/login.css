@@ -1,0 +1,15 @@
+/* Shared form parts. Each scene sets the colours: --card --ink --soft --line --go --go-ink */
+@font-face{font-family:Out;src:url(fonts/outfit-latin-400-normal.woff2);font-display:swap}@font-face{font-family:Out;font-weight:700;src:url(fonts/outfit-latin-700-normal.woff2);font-display:swap}@font-face{font-family:Out;font-weight:900;src:url(fonts/outfit-latin-900-normal.woff2);font-display:swap}@font-face{font-family:DMSerif;src:url(fonts/dm-serif-display-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Out;font-weight:400;src:url(fonts/outfit-latin-ext-400-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1EFF,U+20A0-20C0}@font-face{font-family:Out;font-weight:700;src:url(fonts/outfit-latin-ext-700-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1EFF,U+20A0-20C0}@font-face{font-family:Out;font-weight:900;src:url(fonts/outfit-latin-ext-900-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1EFF,U+20A0-20C0}
+*{box-sizing:border-box}html{height:100%}body{margin:0;min-height:100dvh;font:17px/1.5 Out,system-ui,sans-serif}
+.login{background:var(--card);color:var(--ink);padding:30px 28px;border-radius:24px;width:min(100%,390px)}
+.login h1{margin:0 0 4px;font-size:32px;line-height:1.1;text-wrap:balance}.login>p{margin:0 0 20px;color:var(--soft)}
+.login label{display:block;font-weight:700;margin:16px 0 6px}.box{position:relative}
+.login input:not([type=checkbox]){width:100%;height:52px;padding:0 16px;font:inherit;color:inherit;background:var(--field,transparent);border:2px solid var(--line);border-radius:14px}
+.login input:focus-visible,.login button:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.login [aria-invalid=true]{border-color:var(--bad,#d62f3f)!important}.err{color:var(--bad,#d62f3f);font-weight:700;margin:6px 0 0;min-height:0}.err:empty{display:none}
+.eye{position:absolute;right:4px;top:4px;height:44px;min-width:60px;border:0;background:none;color:inherit;font:700 15px Out,sans-serif;cursor:pointer;border-radius:10px}#password{padding-right:74px!important}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0 20px}.row label{margin:0;font-weight:400;display:flex;gap:9px;align-items:center}.row input{width:20px;height:20px;accent-color:var(--go)}.login a{color:inherit;font-weight:700}
+.go{width:100%;height:54px;border:0;border-radius:14px;background:var(--go);color:var(--go-ink);font:700 18px Out,sans-serif;cursor:pointer;transition:transform .15s,filter .2s}.go:hover{filter:brightness(1.08)}.go:active{transform:scale(.98)}.go[disabled]{opacity:.65;cursor:progress}
+.say{margin:14px 0 0;font-weight:700;text-align:center}.say:empty{display:none}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}

@@ -1,0 +1,27 @@
+{
+ "look": "collage",
+ "media": [
+  "media/jersey-green.webp",
+  "media/jersey-red.webp"
+ ],
+ "pieces": [
+  {
+   "text": "Same old kit?"
+  },
+  {
+   "photo": 0
+  },
+  {
+   "text": "Not this season"
+  },
+  {
+   "photo": 1
+  },
+  {
+   "text": "New colours"
+  }
+ ],
+ "slogan": "Wear your team",
+ "line": "New jerseys, two colours",
+ "music": "groove"
+}

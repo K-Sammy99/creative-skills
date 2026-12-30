@@ -1,0 +1,10 @@
+{
+  "name": "interface-motion",
+  "version": "1.0.0",
+  "description": "Adds the right movement to a site: arrivals, buttons, pop-ups, scrolling, day and night switch.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

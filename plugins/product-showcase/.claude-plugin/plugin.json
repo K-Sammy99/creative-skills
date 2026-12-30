@@ -1,0 +1,10 @@
+{
+  "name": "product-showcase",
+  "version": "1.0.0",
+  "description": "Cuts out product photos and builds colour-switching and glass-carousel product pages.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

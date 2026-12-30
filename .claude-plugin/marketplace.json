@@ -4,7 +4,7 @@
     "name": "K. Sammy"
   },
   "metadata": {
-    "description": "Nine creative skills for Claude"
+    "description": "Seventeen creative skills for Claude"
   },
   "plugins": [
     {
@@ -40,8 +40,8 @@
     {
       "name": "logo-reveal",
       "source": "./plugins/logo-reveal",
-      "description": "Turns an existing logo into a short animated film, in the look that suits the organisation.",
-      "version": "1.0.0"
+      "description": "Turns the logo you have into a short film. Eight looks, matched to your kind of organisation.",
+      "version": "1.1.0"
     },
     {
       "name": "launch-teaser",
@@ -59,6 +59,54 @@
       "name": "skit-cuts",
       "source": "./plugins/skit-cuts",
       "description": "Writes, plans and edits short comedy skits from ordinary phone clips.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "login-scenes",
+      "source": "./plugins/login-scenes",
+      "description": "Designs sign-in pages in three scenes: a lamp you switch on, a person who brings the form, and a calm one.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "interface-motion",
+      "source": "./plugins/interface-motion",
+      "description": "Adds the right movement to a site: arrivals, buttons, pop-ups, scrolling, day and night switch.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "story-website",
+      "source": "./plugins/story-website",
+      "description": "Builds one-page sites carried by one changing shape, or by one person’s photo.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "product-showcase",
+      "source": "./plugins/product-showcase",
+      "description": "Cuts out product photos and builds colour-switching and glass-carousel product pages.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "website-demo-film",
+      "source": "./plugins/website-demo-film",
+      "description": "Films your real website on a laptop, a tablet and a phone, ending on the address.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "step-teacher",
+      "source": "./plugins/step-teacher",
+      "description": "Checks the facts and makes short captioned lessons, with a free voice if you need one.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "morph-advert",
+      "source": "./plugins/morph-advert",
+      "description": "Makes one-idea adverts: a shape that becomes your product, or a torn-paper collage.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "satisfying-loop",
+      "source": "./plugins/satisfying-loop",
+      "description": "Makes calm, endless 3D loops for screens, hooks and backgrounds.",
       "version": "1.0.0"
     }
   ]

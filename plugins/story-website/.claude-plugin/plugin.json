@@ -1,0 +1,10 @@
+{
+  "name": "story-website",
+  "version": "1.0.0",
+  "description": "Builds one-page sites carried by one changing shape, or by one person’s photo.",
+  "author": {
+    "name": "K. Sammy"
+  },
+  "homepage": "https://github.com/K-Sammy99/creative-skills",
+  "license": "MIT"
+}

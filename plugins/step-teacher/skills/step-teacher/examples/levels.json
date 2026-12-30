@@ -1,0 +1,17 @@
+{
+ "look": "levels",
+ "media": [
+  "media/jersey.jpg"
+ ],
+ "levels": [
+  "Blocks",
+  "Outline",
+  "Colour",
+  "Shape",
+  "Detail",
+  "Finished"
+ ],
+ "hook": "How a design gets good",
+ "title": "Now it is ready",
+ "line": "Keep going one more step"
+}
