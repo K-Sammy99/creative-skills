@@ -18,7 +18,8 @@ A small JSON file. Paths are relative to it.
 | `face` | Lettering: `heavy`, `bold`, `serif`, `tall`, `wide`, `chunky`, `hand` |
 | `cloth`, `backdrop`, `rim` | `unveil` and `gear` only (`backdrop` also for `craft`) |
 | `colour` | `craft`: `true` keeps the photos in full colour |
-| `exit` | `true` ends by breaking the picture into dust |
+| `exit` | `true` ends by breaking the picture into dust, or into smoke in `neon` |
+| `encore` | `gear`: `false` leaves out the wall of copies |
 | `wordmark` | The brand's own name artwork as a PNG, used in place of typed letters (`unveil`, `world`) |
 | `date` | A small date label under the name (`unveil`) |
 | `order`, `logo_size`, `seconds_each` | `world` only; see `looks.md` |

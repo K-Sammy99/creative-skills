@@ -5,7 +5,7 @@ description: Turns one real portrait photo into a video where a pencil draws the
 
 # Portrait Reveal
 
-Being drawn takes time and attention, so watching it feels like being honoured. The viewer also plays a game: who is it? The moment the eyes appear, they know. Then the real photo pays it off. **It is a gift format.** Use it to celebrate one person, not to sell a product.
+Being drawn takes time and attention, so watching it feels like being honoured. The viewer also plays a game: who is it? The moment the eyes appear, they know. The hand matters: it says a person took the time. Then the real photo pays it off. **It is a gift format.** Use it to celebrate one person, not to sell a product.
 
 ## 1. Get the photo
 
@@ -13,7 +13,7 @@ Being drawn takes time and attention, so watching it feels like being honoured. 
 - Permission from the person, or a parent for a child. Do not use it on a stranger, or to mock someone.
 - The exact name, and one line: "Best Graduating Student, 2027".
 - For `gallery`: up to 5 more photos of the same person or their work.
-- Optional: a PNG of a real hand holding a pen, cut out, for `"hand"`. Without it a pencil draws by itself.
+- The hand that draws: three skin tones are included (`"hand_tone": "deep"`, `"brown"`, `"light"`). Match the artist if there is one. Your own photo of a hand holding a pen, cut out, goes in `"hand"`; `"hand_tone": "none"` leaves only the pencil.
 
 The photo is used as it is. Do not reshape the face, lighten skin or add things that were not there.
 

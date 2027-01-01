@@ -48,7 +48,7 @@ Pick the card from the content: `tables` for before and after data, `compare` fo
 
 Times are spread by word length, so check three words and split the clip if they drift. A transcription tool that gives word times is better; save them in the same form.
 
-**No voice?** `python scripts/voice.py script.txt voice.wav --voice 16` makes one for free, offline, with word times. Say in the credits that the voice is computer-made. With a clip of someone else's mouth moving, keep the picture small and never use it to put words in a real person's mouth.
+**No voice?** `python scripts/voice.py script.txt voice.wav --voice 16` makes one for free, offline, with word times. For `drive` and other films with fixed scenes, start a line with the second it belongs to (`@5.7 Real shapes.`) and name each step as it lands: the ear confirms the jump the eye just saw. Say in the credits that the voice is computer-made. With a clip of someone else's mouth moving, keep the picture small and never use it to put words in a real person's mouth.
 
 ## 5. Make it
 

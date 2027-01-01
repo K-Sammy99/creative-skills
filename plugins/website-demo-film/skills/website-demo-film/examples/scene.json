@@ -1,0 +1,28 @@
+{
+ "look": "scene",
+ "setting": "study",
+ "brand": "#0f7b72",
+ "accent": "#8fe3d3",
+ "name": "PORCIA",
+ "brief": "“Just a simple page for group projects”",
+ "reply": "So it does one thing well",
+ "notes": [
+  "who does what?",
+  "split it fairly",
+  "start on Monday"
+ ],
+ "tagline": "From blank page to finished project, together.",
+ "url": "porcia-projects.vercel.app",
+ "media": [
+  {
+   "src": "media/laptop.webp",
+   "labels": [
+    "Start here",
+    "Three simple steps",
+    "Everything you need",
+    "Any field, any level"
+   ],
+   "scroll": 0.93
+  }
+ ]
+}

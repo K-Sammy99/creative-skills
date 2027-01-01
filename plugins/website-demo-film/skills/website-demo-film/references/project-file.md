@@ -9,13 +9,18 @@
 
 | Field | Meaning |
 |---|---|
-| `look` | `tour` or `app` |
+| `look` | `tour`, `scene` or `app` |
 | `name`, `tagline`, `url`, `question` | The end card. Only `name` is required |
 | `hook` | Opening words |
 | `logo` | SVG or PNG for the end card |
 | `brand`, `accent`, `paper` | Colours as `#rrggbb`. `paper` is the background; it follows `brand` when left out |
 | `mode` | `light` for a pale background |
 | `everywhere` | `tour`: words over all the devices together. Default "One site. Every screen." |
+| `setting` | `scene`: `study` (lamp light, books), `cafe` (dark wood, coffee beans), `workshop` or `office` |
+| `brief`, `reply` | `scene`: the client's request at the top, your answer at the bottom |
+| `notes` | `scene`: up to three short lines written on the pad |
+| `table`, `light` | `scene`: colours of the table and the lamp |
+| `seconds` | `scene`: time on the table before the end card |
 | `numbers` | `app`: up to four, for example `{"to": 15, "before": "Up to ", "after": "", "label": "people in a team"}` |
 | `size` | `1080x1920` (default), `1920x1080`, `1080x1080`, or any even numbers |
 | `sound` | `true` (default), `false`, or an audio file. With a file the made music stops and the effects stay |

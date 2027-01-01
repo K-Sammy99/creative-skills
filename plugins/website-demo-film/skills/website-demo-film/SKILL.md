@@ -12,7 +12,10 @@ Anyone can say "our new site is live". This film proves it: the real pages, work
 | Look | Idea behind it | It makes people feel | Best for |
 |---|---|---|---|
 | `tour` | The same site moves from computer to tablet to phone | "This is finished, and it works for me" | Launches, relaunches, client handovers, schools, councils, charities, portfolios |
+| `scene` | The client's small request, then the finished site on a laptop, on a real-looking table where its users sit | "They listened", calm, a wink | Designers and agencies showing one job, cafés, study sites, workshops, first posts about a new site |
 | `app` | One phone and a few true numbers | "This is quick and it adds up" | Money, booking, study, delivery and health apps, online shops |
+
+For `scene`, the idea is the gap between the two lines: the brief is modest ("Just a simple page"), the reply is modest too, and the picture does the boasting. Pick the `setting` where a visitor would open the site.
 
 Only a phone version is good? Use `app`. Only a computer version? Use `tour` with one item and say so. Matches by organisation are in `references/who-needs-what.md`.
 

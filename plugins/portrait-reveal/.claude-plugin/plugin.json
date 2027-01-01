@@ -1,6 +1,6 @@
 {
   "name": "portrait-reveal",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Draws a person in pencil from their photo, then turns the drawing into the real picture.",
   "author": {
     "name": "K. Sammy"

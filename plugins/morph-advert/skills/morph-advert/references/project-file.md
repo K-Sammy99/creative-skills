@@ -31,6 +31,7 @@ A drink cannot honestly promise energy, health or sleep unless the maker can pro
 | `pieces` | In order: `{"text": "Same old kit?", "paper": "#ffffff", "face": "heavy"}` or `{"photo": 0}` (number in `media`), with `"sticker": false` for no white edge |
 | `papers` | Colours the scraps use in turn |
 | `table` | Colour of the surface |
+| `desk`, `thread` | `false` for a plain table without squared paper, clips, thread and tape; colour of the thread |
 | `seconds_each` | Time per piece, default 1.45 |
 
 ## All looks

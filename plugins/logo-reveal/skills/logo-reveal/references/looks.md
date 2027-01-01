@@ -23,13 +23,13 @@ Times are from the start of the film. "By hand" is for CapCut, Premiere, After E
 
 ## device
 **Idea.** The brand lives on a screen and leaves it. Cube, phone and panels show the logo from many sides without any copy.
-**Beats.** 0 to 2.7 s cube spins over a turning phone; 2.7 s fly into the cube; four panels drop in and line up; 5.1 s the logo lands over a lit floor with dust; name and address.
+**Beats.** 0 to 2.7 s cube spins over a turning phone; 2.7 s fly into the cube; glass panels tumble past the camera and line up; then the logo lands over a lit floor with dust; name and address.
 **Watch.** The phone is a plain invented one. Do not add another maker's marks.
 **By hand.** Phone mock-up clip, four vertical crops of the logo sliding in from top and bottom 0.26 s apart, blur-zoom to a final card.
 
 ## neon
 **Idea.** Switch it on. The outline comes first, so the shape is learned before the colour.
-**Beats.** 0.2 s three faint copies; 0.85 s a spark traces the edge; 2.35 s it fills with colour; 2.6 s punch in; 3.55 s the name lands letter by letter.
+**Beats.** 0.2 s three faint copies; 0.85 s a spark traces the edge; 2.35 s it fills with colour; 2.6 s punch in; 3.55 s the name lands letter by letter; with `"exit": true` the sign tears into coloured smoke.
 **Settings.** `accent` is the electric colour, `brand` the glow behind. `face: "wide"` suits it.
 **Watch.** Bold shapes only. Keep flicker slow; faster than three flashes a second can harm people with photosensitive epilepsy.
 **By hand.** Find-edges effect on a copy of the logo, add glow, reveal with a clock wipe, flash, cut to the colour version, type-on text with a scale-down.
@@ -43,7 +43,7 @@ Times are from the start of the film. "By hand" is for CapCut, Premiere, After E
 
 ## gear
 **Idea.** Many parts, one job. The logo is the last part, and nothing works until it locks in.
-**Beats.** 0 to 2.7 s the camera swings from low to straight on while rings fly in; 3.35 s the logo locks with a hit; name.
+**Beats.** 0 to 2.7 s the camera swings from low to straight on while rings fly in; 3.35 s the logo locks with a hit; a wall of copies rolls by and one turns over like a coin; back to the single mark and the name. `"encore": false` stops after the lock.
 **Settings.** `accent` colours some of the rings, `ring` the band around the logo.
 **Watch.** Name the trade in `line`; cogs alone could be any factory.
 **By hand.** Ring and cog pictures with clear backgrounds, each spinning at its own speed and stopping within half a second of each other, logo scales in with a spin, shake and flash on the lock.
@@ -52,7 +52,7 @@ Times are from the start of the film. "By hand" is for CapCut, Premiere, After E
 **Idea.** One thing stays still while everything else changes, so the eye keeps returning to it. By the end the logo feels as if it has always been there.
 **Beats.** 0.5 s of plain paper; a new world about every half second, the logo locked to the same spot and size; then calm: the plain logo grows, name and line under it.
 **Media.** 0 to 8 photos or clips. Clear-background pictures of clothes and bags get the logo printed on them; other photos fill the screen behind it. Paper, construction lines, tiles, brand colour, night and outlined names fill the gaps by themselves.
-**Settings.** `order` mixes them by hand: numbers are your media, words are `paper`, `lines`, `brand`, `tile`, `night`, `outline`. In a media item: `mark` is where on the shirt the logo sits (`[0.5, 0.42]`), `logo` its size there, `badge: false` for no light disc behind it, `dark` how much to dim a photo.
+**Settings.** `order` mixes them by hand: numbers are your media, words are `paper`, `lines`, `brand`, `tile`, `night`, `outline`, and three places drawn for you: `wall` (sunlit concrete), `bag` (cloth tote) and `book` (black notebook with an elastic band). In a media item: `mark` is where on the shirt the logo sits (`[0.5, 0.42]`), `logo` its size there, `badge: false` for no light disc behind it, `dark` how much to dim a photo.
 **Watch.** This shows how things *could* look. If the shirts do not exist yet, say "preview". Do not jump between black and white pictures again and again; it flashes.
 **By hand.** Lock the logo on the top layer, put clips under it, cut them every 12 to 15 frames on the beat.
 

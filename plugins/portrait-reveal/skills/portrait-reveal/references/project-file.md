@@ -10,7 +10,8 @@
 | `background` | `clear` (default) draws only the person; `keep` draws everything |
 | `accent` | Colour of the sparks |
 | `pencil`, `paper` | Colours |
-| `hand` | PNG of a hand with a pen, clear background. `hand_tip`: where the pen tip is, as `[x, y]` from 0 to 1. `hand_width`: size, 0.62 of the picture by default |
+| `hand_tone` | The drawn hand: `deep` (default), `brown`, `light`, or `none` for a pencil alone |
+| `hand` | Your own PNG of a hand with a pen, clear background. `hand_tip`: where the pen tip is, as `[x, y]` from 0 to 1. `hand_width`: size, 0.86 of the picture by default |
 | `face` | Lettering: `serif` (default), `heavy`, `bold`, `hand`, `tall`, `wide`, `chunky` |
 | `size` | `1080x1920` (default), `1920x1080`, `1080x1080`, or any even numbers |
 | `sound` | `true` (default), `false`, or an audio file. With a file the made music stops and the effects stay |

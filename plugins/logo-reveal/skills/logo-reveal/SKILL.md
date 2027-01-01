@@ -31,10 +31,10 @@ Read `references/who-needs-what.md` for the full match of organisation, logo typ
 | `unveil` | A cloth is pulled off the logo on a stage | "This is an occasion" | Rebrands, anniversaries, schools, churches, councils, openings |
 | `glint` | Light slides over a dark tile, then the lights come on | Clean, ready, modern | Shops, apps, profile badges, everyday end cards |
 | `beam` | A slim beam finds a simple mark on black | Calm, costly, sure | Law, property, finance, architects, fashion |
-| `device` | A cube floats over a phone, panels slide, the logo lands | Digital, quick | Apps, software, phone shops, online stores |
-| `neon` | Electric edges trace the logo, then it fills with colour | Night, energy | Clubs, music, games, drinks, street food |
+| `device` | A cube floats over a phone, the logo lands, glass panels tumble past | Digital, quick | Apps, software, phone shops, online stores |
+| `neon` | Electric edges trace the logo, it fills with colour and can break into smoke (`"exit": true`) | Night, energy | Clubs, music, games, drinks, street food |
 | `craft` | Close-ups in moving light, one breath of black, the logo | Skill, quality | Makers, studios, coffee, instruments, watches, salons |
-| `gear` | Rings and a toothed wheel lock the logo in place | Precision, reliability | Engineering, factories, garages, builders, technical colleges |
+| `gear` | Rings and a toothed wheel lock the logo in place, then a wall of them rolls by and one turns over | Precision, reliability | Engineering, factories, garages, builders, technical colleges |
 | `world` | The logo never moves while clothes, places, tiles and light change behind it | "They are everywhere", confident | New identities, merchandise, clubs, associations, brands with things to show |
 
 Say which look you chose and why in one sentence. Offer a second only if it is a close call. If the person names a look, use it.

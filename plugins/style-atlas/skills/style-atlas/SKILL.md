@@ -1,6 +1,6 @@
 ---
 name: style-atlas
-description: Chooses and applies the right visual style from 21 design styles (minimalism, maximalism, futuristic, vector, collage, retro, cyberpunk, pop art, glassmorphism, clay, pixel, editorial, Y2K, Swiss, bohemian, Victorian, graffiti, aurora, handwritten, surreal and the GOAT signature blend) for any product or audience. Use for any poster, ad, packaging, logo, social post, landing page, app screen, slide, thumbnail or image prompt, whenever someone asks what style suits their product, names a style, or wants a design to look less generic, even if they never say "style".
+description: Chooses and applies the right visual style from 21 design styles (minimalism, maximalism, futuristic, vector, collage, retro, cyberpunk, pop art, glassmorphism, clay, pixel, editorial, Y2K, Swiss, bohemian, Victorian, graffiti, aurora, handwritten, surreal and the GOAT signature blend) for any product or audience, plus two made for movement, isometric and paper-cut. Use for any poster, ad, packaging, logo, social post, landing page, app screen, slide, thumbnail or image prompt, whenever someone asks what style suits their product, names a style, or wants a design to look less generic, even if they never say "style".
 ---
 
 # Style Atlas
@@ -61,6 +61,10 @@ First pick is the safe strong choice. Second is the bolder one. "Not" is the com
 ## Mixing styles
 
 Use one style fully. If a second is needed, it supplies one thing only: its type, its colour or its texture. Two half-styles look like a mistake. The exception is the GOAT signature, which has its own rules in the reference.
+
+## When it has to move
+
+For a film, an animated post or a moving web page, read `references/moving.md`. It says how each style moves, and adds two styles that are made for movement: **isometric** (a small model that shows how something works) and **paper-cut** (layers of paper that tell a story). Both have a working scene in `assets/moving-styles.html` to restyle.
 
 ## Final check
 

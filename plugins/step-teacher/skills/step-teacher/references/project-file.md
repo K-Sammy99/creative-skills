@@ -42,7 +42,7 @@ In the script for `voice.py`, a `---` after the opening line starts step 1.
 | `signs` | Six short words for the shop signs |
 | `seconds_each`, `quality` | Time per early step (1.55); sharpness of the 3D, 0.5 to 1 (0.75) |
 
-No media needed. About 31 seconds of film. Without a graphics card it takes about ten minutes to make.
+No media needed. About 31 seconds of film. With a voice use `"seconds_each": 2.3` (about 37 seconds) and `"music_level": 0.8`; `examples/drive-voice.txt` is a script whose lines are timed to it. Without a graphics card it takes about ten minutes to make.
 
 ## All looks
 | Field | Meaning |

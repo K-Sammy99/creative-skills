@@ -2,6 +2,7 @@
 """Free offline voice, plus the time of every word, for Step Teacher.
 
 voice.py script.txt out.wav --voice 16        one line of script.txt = one sentence; a line with only --- marks a new step
+                                              start a line with @12.5 to place it at that second of the film
 voice.py --own talk.wav script.txt out.json  no new voice: only spread the typed words over your own recording (first word at --start, last at --end)
 
 Writes out.wav and out.json: {"words": [[seconds, "word"], ...], "steps": [seconds, ...], "seconds": total}
@@ -52,9 +53,14 @@ def main():
             if l == "---": steps.append(words[min(n, len(words) - 1)][0])
             else: n += len(pieces(l))
         json.dump({"words": words, "steps": steps, "seconds": a.end}, open(a.out, "w"), ensure_ascii=False); return print("wrote", a.out)
-    tts = engine(a.models, " ".join(s for l in lines for _, s in pieces(l))); R = 24000; buf = [np.zeros(int(.15 * R))]; t = .15; new = False
+    tts = engine(a.models, " ".join(s for l in lines for _, s in pieces(re.sub(r"^@[\d.]+\s+", "", l)))); R = 24000; buf = [np.zeros(int(.15 * R))]; t = .15; new = False
     for l in lines:
         if l == "---": new = True; continue
+        m = re.match(r"@([\d.]+)\s+", l)
+        if m:
+            at = float(m[1]); l = l[m.end():]
+            if at > t: buf.append(np.zeros(int((at - t) * R))); t = at
+            elif at < t - .3: print(f"NOTE: '{l[:40]}' starts {t - at:.1f} s late; shorten the line before it or raise --speed")
         ps = pieces(l); r = tts.generate(" ".join(s for _, s in ps), sid=a.voice, speed=a.speed); R = r.sample_rate; x = np.array(r.samples); on = np.where(np.abs(x) > .01)[0]; x = x[max(0, on[0] - 400):on[-1] + 1200]
         if new: buf.append(np.zeros(int(.25 * R))); t += .25; steps.append(round(t, 2)); new = False
         words += spread(ps, t, t + len(x) / R - .05); buf += [x, np.zeros(int(a.gap * R))]; t += len(x) / R + a.gap

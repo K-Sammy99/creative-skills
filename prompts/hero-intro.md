@@ -4,10 +4,12 @@ Make a title-sequence video introducing: [product range / accessories / app feat
 Cast (3 to 6): 
 1. [name] - [what it is] - [one true benefit] - [colour, or "choose"] - [picture attached, or "draw it"]
 2. ...
+For people: [photo, waist up, facing the camera] - [role, for example "the Explainer"] - they agreed: [yes]
 The problem before they arrive: [two short lines, or "write them"]
 Logo or title: [text or file]
 End line and where to get it: [text]
 Background mood: [storm, rays, rings, city, waves, leaves, or "match each one"]
+Ending: [all together / in front of the blast]   Five-panel wall: [yes / no]
 Length and shape: [25 seconds, widescreen] 
 Sound: [original music / my track attached / voiceover]
 Credits: [name - role]. Credit Claude for what it does and list tools last.

@@ -15,7 +15,7 @@ Write one sentence: "It turns ___ into ___." Noise into calm. An empty battery i
 |---|---|---|---|
 | `morph` | One shape, no cuts, ends as the real product | "Oh, clever" | One product with one clear benefit: drinks, headsets, shoes, soap, lamps, apps |
 | `drink` | Low energy becomes a full can. One ball carries the eye from the first second to the last full stop | "I want one" | Energy, soft and fruit drinks, malt, water, juice, coffee in cans; the can is real 3D and turns |
-| `collage` | Scraps pinned together until they make sense | "Something is being said" | Campaigns, fashion, team kits, culture, charity and awareness messages |
+| `collage` | Scraps pinned to squared paper, with thread, clips and tape, until they make sense, like a planner's desk | "Something is being said" | Campaigns, fashion, team kits, culture, charity and awareness messages |
 
 Shapes for common problems and trades are in `references/who-needs-what.md`.
 
