@@ -14,7 +14,7 @@ Take what the person gave and invent the rest, saying what was invented:
 - For each: a **name** (real product name, or a short hero name), **what it is**, and a **power** (one true benefit in six words or fewer). Powers must be true claims: "Lasts two days" only if it does.
 - The threat (the problem in the buyer's day, in two short lines), the logo, the tagline, the end line, and credits.
 
-If there are no pictures, draw simple SVG versions or ask for photos.
+**Real by default.** Use real photos or footage of the people and products, not flat drawings or stickers. Ask for them if they are missing: for people, a chest-up video of 3 seconds each (turn to camera, small smile, slight wind or movement) beats a still photo; for products, a hand using it beats a cut-out. If they have nothing, offer a connected AI video generator: state the cost and wait for a yes, ask for photorealistic invented people with natural skin and light, and say that AI was used. Never copy a real person's face without agreement. Draw simple versions only if the person asks for that look or accepts a clearly labelled draft.
 
 ## 2. Sequence
 
