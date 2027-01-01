@@ -1,0 +1,13 @@
+{
+ "look": "run",
+ "size": "1080x1920",
+ "media": [
+  "poster.png"
+ ],
+ "poster": true,
+ "from": 10,
+ "beat": 0.8,
+ "accent": "#f0b429",
+ "city": "#1c4fa3",
+ "hold": 4
+}

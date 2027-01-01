@@ -5,5 +5,6 @@
  "call": {"media": [2, 10], "text": ["name", "title"], "seconds": 5},
  "event": {"media": [3, 10], "text": ["name", "title"], "seconds": 5},
  "three": {"media": [2, 8], "text": ["title"], "seconds": 5},
- "leader": {"media": [1, 8], "text": ["title"], "seconds": 5}
+ "leader": {"media": [1, 8], "text": ["title"], "seconds": 5},
+ "run": {"media": [1, 8], "text": [], "seconds": 5}
 }

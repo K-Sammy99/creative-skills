@@ -17,6 +17,8 @@
 | Musician, DJ | Single, tour | `typed`, `event` | "Turn it up on Friday" |
 | Film, theatre, video creator | Premiere, new series | `leader`, `typed` | "Lights off" |
 | Car or bike club, sport, gym | Meet, match, race | `event` | Name the rival or the road |
+| Youth group, movement, outreach, new association | First meeting, outreach day, launch | `run` | The poster says it; the run only builds to it |
+| Marathon, sports day, fitness club | Registration, race day | `run` | "Your turn to run" |
 | Festival, concert | Line-up, tickets | `event`, `three` | "Tickets at noon" |
 | Company, HR | Town hall, training, party | `call`, `leader` | "Finance is calling" (a light joke works inside a company) |
 | Family | Wedding, birthday, baby | `glimmer`, `call` | Save the date |

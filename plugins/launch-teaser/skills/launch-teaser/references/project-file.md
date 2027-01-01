@@ -10,11 +10,11 @@ A small JSON file. Paths are relative to it.
 
 | Field | Meaning |
 |---|---|
-| `look` | `typed`, `search`, `glimmer`, `call`, `event`, `three`, `leader` |
-| `media` | 2 to 10 files (`leader` 1 or more, `search` and `event` 3 or more). The last one sits behind the facts |
+| `look` | `typed`, `search`, `glimmer`, `call`, `event`, `three`, `leader`, `run` |
+| `media` | 2 to 10 files (`leader` and `run` 1 or more, `search` and `event` 3 or more). The last one sits behind the facts |
 | `hook` | First words. Needed by `typed` and `glimmer` |
 | `question` | Default "Are you ready?" |
-| `title` | Closing words. Always needed |
+| `title` | Closing words. Always needed, except in `run` with a poster |
 | `name`, `by` | What it is, and who is behind it |
 | `date`, `place`, `link` | Shown on the closing card. Leave out what is not known |
 | `accent` | One bright colour as `#rrggbb` |
@@ -22,7 +22,10 @@ A small JSON file. Paths are relative to it.
 | `pace` | Length of the shots: 1 is normal, 1.3 calmer, 0.8 faster |
 | `dark`, `sat` | Darkening of the shots (0 to 0.6) and colour strength (0 to 1.3) |
 | `calling`, `slide`, `reply` | Words in `call`, for other languages |
-| `from`, `beat` | `leader`: first number, seconds per number |
+| `from`, `beat` | `leader` and `run`: first number, seconds per number |
+| `poster` | `run`: `true` when the first file is a finished poster. It is never cropped and becomes the ending |
+| `city`, `numbers` | `run`: colour of the buildings, colour of the figures, as `#rrggbb` |
+| `ways` | `run`: `false` shows the poster once instead of four ways |
 | `lean` | `event`: `false` keeps shots level |
 | `size` | `1080x1920` (default), `1920x1080`, `1080x1080`, or any even numbers |
 | `sound` | `true` (default), `false`, or an audio file. With a file the made music stops and the effects stay |

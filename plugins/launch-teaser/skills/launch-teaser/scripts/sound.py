@@ -2,7 +2,7 @@
 """Original, licence-free music and sound effects made from numbers. Needs numpy and scipy.
 
 render.py calls make(). On its own: sound.py STYLE out.wav --seconds 12
-STYLE: heroic | groove | bright | ambient | tension | elegant | none
+STYLE: heroic | run | groove | bright | ambient | tension | elegant | none
 Cues: {"t": seconds, "fx": name, "gain": 1}. Names are the keys of FX below.
 """
 import argparse, wave
@@ -60,6 +60,16 @@ def heroic(m, T):
             for k in range(8): m.add(hat(.02), t + k * .25 + .125, .12, .4)
             tune = [74, 77, 81, 79, 77, 74, 72, 73]; m.add(brass(tune[i % 8], 1.5), t, .2, 0, .5)
         else: m.add(taiko(50), t + 1, .5, 0, .5)
+def run(m, T):
+    b = .4; m.add(pad([33, 45, 52], 7, 500), 0, .5, 0, .5)
+    prog = [(33, [57, 60, 64]), (29, [57, 60, 65]), (36, [55, 60, 64]), (31, [55, 59, 62])]
+    for i in range(int(T / b)):
+        t = i * b; root, ch = prog[(i // 8) % 4]; g = min(1, .35 + t / 6)
+        m.add(taiko(54), t, .55 * g if i % 2 == 0 else .2 * g, 0, .25)
+        for k in range(4): m.add(bass(root + (12 if k == 3 else 0), .09), t + k * b / 4, .26 * g, 0, 0)
+        if t > 3: m.add(hat(.02), t + b / 2, .14, .4)
+        if i % 8 == 0: m.add(pad([x + 12 for x in ch], b * 9, 1500), t, .3 * g, 0, .5)
+        if t > 5 and i % 8 in (0, 3, 6): m.add(brass(ch[i % 3] + 12, .5), t, .13, .2, .5)
 def groove(m, T):
     b = .55; prog = [(41, [60, 63, 67, 70]), (46, [62, 65, 68, 72]), (39, [58, 62, 65, 67]), (44, [60, 63, 67, 72])]
     for i in range(int(T / b)):
@@ -116,7 +126,12 @@ def ring(d=1.1): return sum(tone(f, d, .5) for f in (659, 880, 1318)) * .3 + np.
 def gear(): n = int(.16 * R); return filt(rng.standard_normal(n), 900, "high") * env(n, .001, .02) + sum(tone(f, .16, .05) for f in (523, 1377, 2210)) * .25
 def shutter(): x = np.zeros(int(.16 * R)); a = key(); x[:len(a)] += a; b = int(.07 * R); x[b:b + len(a)] += a[:len(x) - b]; return x
 def buzz(d=.25): n = int(d * R); return filt(rng.standard_normal(n), 3000) * (np.sin(2 * np.pi * 50 * np.arange(n) / R) > 0) * env(n, .002, .12)
-FX = dict(boom=boom, hit=lambda: taiko() * 1.1, whoosh=lambda: whoosh(.55), swish=lambda: whoosh(.3) * .8, tick=lambda: tone(1500, .05, .015), beep=lambda: tone(1000, .11), beeplong=lambda: tone(1000, .4), ring=ring,
+def smash():
+    n = int(.9 * R); x = filt(rng.standard_normal(n), 3000, 'high') * env(n, .001, .09) * .7
+    for k in range(16): y = tone(1400 + 3200 * rng.random(), .12, .03) * .16; i = int(rng.random() * .4 * R); x[i:i + len(y)] += y
+    b = boom()[:n]; return x + b * .7
+def step(): n = int(.12 * R); return filt(rng.standard_normal(n), 420) * env(n, .002, .025) * 1.6 + tone(70, .12, .03) * .5
+FX = dict(smash=smash, step=step, boom=boom, hit=lambda: taiko() * 1.1, whoosh=lambda: whoosh(.55), swish=lambda: whoosh(.3) * .8, tick=lambda: tone(1500, .05, .015), beep=lambda: tone(1000, .11), beeplong=lambda: tone(1000, .4), ring=ring,
           key=key, click=lambda: key() * 1.6, scribble=scribble, cloth=cloth, riser=riser, sparkle=sparkle, pop=lambda: layer((0, tone(520, .09, .03)), (0, tone(780, .06, .02))), gear=gear, shutter=shutter, buzz=buzz,
           sting=lambda: layer(*[(i * .13, marimba(k)) for i, k in enumerate((67, 71, 74, 79))]))
 

@@ -1,4 +1,4 @@
-# The seven looks
+# The eight looks
 
 "By hand" is for CapCut, Premiere or similar.
 
@@ -40,6 +40,14 @@
 **Idea.** The countdown before old cinema films. Everyone reads it as "sit down, it is starting".
 **Beats.** `from` 10 to 3 (default 5) at `beat` seconds each (default 0.75); then the film. For a hall screen use `"from": 10, "beat": 1`, which is ten real seconds to get people seated.
 **By hand.** Circle, cross-lines, big number, a clock wipe once per number, dust and grain on top, a beep per number.
+
+## run
+**Idea.** Effort before reward. Somebody is running at the date, so the viewer runs with them, and zero has earned the big opening. The body is only light, so it can be anyone watching.
+**Beats.** Side view of the runner with ribbons of light behind; the camera swings round to his back so the numbers come at us; each number breaks into tiles as he hits it; part way down he bursts and becomes four comets; zero breaks, half a second of dark, four sparks swing round into one fire, and the fire opens as a ring with the picture inside.
+**Then.** With `"poster": true`: the poster rises from a phone, arrives in strips, lands as a stack of prints, and holds for `hold` seconds (4 is right for a date and a number). Without it: the first file is in the ring, the others are thrown, and the closing card gives the facts.
+**Settings.** `from` 3 to 10, `beat` seconds per number (0.8 to 0.9), `accent` for the light, `city` for the buildings, `numbers` for the figures, `"ways": false` to go straight from the ring to the poster. Take the two colours from the logo: the bright one for the light, the dark one for the city.
+**Watch.** Match the poster to the film's shape, upright for status and wide for a screen. A poster in the other shape is kept whole on a blurred copy of itself. Use it for one big thing; a run every week stops meaning anything.
+**By hand.** A running figure with an edge-glow effect over a black street; numbers spaced along the road, each with a shatter on the beat; a flash; a circle mask growing over the poster with a fire ring on its edge; end on a still poster for four seconds.
 
 ## Five phone shots when there are no pictures
 Hold the phone upright, wipe the lens, stand near a window or go out in the late afternoon, four seconds each, no talking:

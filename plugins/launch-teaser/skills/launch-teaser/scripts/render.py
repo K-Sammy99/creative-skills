@@ -142,6 +142,7 @@ def main():
     rule = looks[look]; notes = []; lo, hi = rule.get("media", [0, 0]); given = cfg.get("media", [])
     if len(given) < lo: die(f"'{look}' needs at least {lo} photo(s) or clip(s) in \"media\"; {len(given)} given")
     if hi and len(given) > hi: notes.append(f"'{look}' uses the first {hi} of {len(given)} media files"); given = given[:hi]
+    if look == "run" and not cfg.get("poster") and not cfg.get("title"): die("'run' needs a \"title\", or \"poster\": true when the first file is a finished poster")
     for k in rule.get("text", []):
         if not cfg.get(k): die(f"'{look}' needs \"{k}\"")
     if rule.get("logo") and not cfg.get("logo"): die(f"'{look}' needs a \"logo\" file")

@@ -36,6 +36,7 @@ These skills were learned from 37 reference recordings. Each row gives the **ide
 | Big words, then thrown action shots | Speed first, facts last. | [launch-teaser](plugins/launch-teaser/skills/launch-teaser/SKILL.md) | event | Sport, cars, concerts |
 | 3, 2, 1, each photo uncovered by a beam of light | Counting down makes the viewer wait; the light makes each picture a small prize. | [launch-teaser](plugins/launch-teaser/skills/launch-teaser/SKILL.md) | three | Launch day, tickets |
 | Old film countdown | Everyone knows what comes after it: the show. | [launch-teaser](plugins/launch-teaser/skills/launch-teaser/SKILL.md) | leader | Screenings, theatre, streams |
+| A runner made of light breaks 10 to 0, and a ring of fire opens the poster | Effort before reward: the viewer runs with them, so the poster feels earned. Then it stays still long enough to read. | [launch-teaser](plugins/launch-teaser/skills/launch-teaser/SKILL.md) | run | Outreaches, youth groups, movements, sports days, a poster that needs a film |
 
 ## People
 

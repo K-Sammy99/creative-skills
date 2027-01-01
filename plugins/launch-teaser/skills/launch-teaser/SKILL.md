@@ -1,11 +1,11 @@
 ---
 name: launch-teaser
-description: Makes short "something is coming" and event promo videos with sound from the person's own photos and clips, in seven looks (typed message, search bar, passing light, incoming phone call, action event, 3-2-1, film countdown). Always ends with what, when and where. Use for a teaser, coming soon, stay tuned, countdown, save the date, event trailer, opening soon, product or app launch, new arrival, programme, concert, conference, crusade, match day, open day, or music or film release video, for any business, school, church, club, brand or person. Also use to turn a folder of photos into a hype video.
+description: Makes short "something is coming" and event promo videos with sound from the person's own photos and clips, in eight looks (typed message, search bar, passing light, incoming phone call, action event, 3-2-1, film countdown, and a runner made of light who smashes a 10 to 0 countdown until a ring of fire opens the poster). Always ends with what, when and where. Use for a teaser, coming soon, stay tuned, countdown, save the date, event trailer, opening soon, product or app launch, new arrival, programme, concert, conference, crusade, match day, open day, or music or film release video, for any business, school, church, club, brand or person. Also use to turn a finished poster or flyer, or a folder of photos, into a hype video.
 ---
 
 # Launch Teaser
 
-A teaser opens a gap ("what is it?") and does not fill it. The seven looks are seven ways to open the gap. All of them then show real pictures and close with the facts. **Curiosity gets the first two seconds; the real photos earn trust; the date gets people to come.** Leave out any one and it fails.
+A teaser opens a gap ("what is it?") and does not fill it. The eight looks are eight ways to open the gap. All of them then show real pictures and close with the facts. **Curiosity gets the first two seconds; the real photos earn trust; the date gets people to come.** Leave out any one and it fails.
 
 ## 1. Get the material
 
@@ -32,8 +32,11 @@ Check that people shown have agreed, with a parent's permission for children. As
 | `event` | Big words, then long thrown shots | Adrenaline | Cars, sport, concerts, festivals, dance |
 | `three` | A question, then 3, 2, 1 | "Now" | Launch day, ticket release, premieres |
 | `leader` | An old film countdown | Showtime | Screenings, theatre, shows, streams, class films |
+| `run` | A runner made of light breaks the numbers from 10 to 0; a ring of fire opens the picture | "We have been working towards this" | Outreaches, movements, charities, youth groups, conferences, sports days, a finished poster that needs a film |
 
 More matches, and the campaign order, are in `references/who-needs-what.md`.
+
+**Poster or flyer already made?** Use `run` with `"poster": true` and give the poster as the only file. It stays whole, is shown four ways (in the ring of fire, rising out of a phone, in strips, as a stack of prints), and then holds still long enough to read. Everything on it must be right first: name, date, place, number. Ask the person to check it.
 
 ## 3. Write the words
 
@@ -58,6 +61,6 @@ Order the media like a story: a mystery first (detail, dark, from behind), the p
 - Is anything important under the buttons at the bottom or right edge of Reels and TikTok?
 - Date, place, price and spelling match what the person sent.
 - No more than three full-screen flashes in one second. The looks obey this; do not raise `pace` below 0.75.
-- 10 to 18 seconds. Over 20, take pictures out.
+- 10 to 18 seconds. Over 20, take pictures out. `run` from 10 with a poster takes about 25; start `"from": 5` for a shorter one.
 
 Hand over the film, a one-line reason for the look, and a caption that repeats the date and link in text.
