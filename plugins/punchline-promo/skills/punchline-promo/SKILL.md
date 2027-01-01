@@ -39,7 +39,17 @@ Total 12 to 20 s, vertical for social, wide for a site or event screen. One capt
 
 First cards are the joke, and name ideas rather than real people: "Directed by OVERCONFIDENCE", "Written by NOBODY". Then real credits by role: the person who had the idea and approved it is creator or director; whoever wrote, animated, edited or scored it gets that role; tools come last. Do not use real directors' names, or a TV show's theme tune.
 
-## 4. Make it
+## 4. Real people by default
+
+Make the video look human: real or realistic people, real places, natural light. Do not deliver flat drawings, stickers or cartoon characters unless the person asks for that look. Work down this list and stop at the first that is possible:
+
+1. **Their own footage.** Best and most believable. Ask for it first, and give a shot list if they have none.
+2. **An AI video generator they have connected.** Check the credits and state the cost, then wait for a yes before spending anything. Keep the same people, clothes and place in every shot by reusing one reference image.
+3. **Neither is possible.** Say so plainly. Offer a drawn draft clearly called a draft, not a finished film.
+
+For AI shots, ask for: photorealistic, handheld phone or cinema camera, natural skin texture, real fabric, uneven window light, small imperfect movements, eyes that look at each other. One action per shot, 3 to 6 seconds. Leave text out of the prompt and add captions afterwards. Reject shots with wrong hands, melting objects or changing faces. Invent the people: never copy a real person's face or voice without their agreement, and say in the credits or post that the scenes were made with AI.
+
+## 5. Make it
 
 **From the person's footage.** Ask for the clip if it is not attached. Look at frames every 0.1 s around the fail to pick the cut. Write a plan file (all fields are explained at the top of the script), then:
 
@@ -50,11 +60,13 @@ python scripts/make_promo.py plan.json promo.mp4
 
 `--hits` is the cut time: tension builds to it, then silence, then the tune. Set `--seconds` to the total the second script prints.
 
-**From nothing.** Animate a simple scene as a web page with `window.DURATION` and `window.seek(t)`, film it with `scripts/film.py`, and use that clip. `assets/example-scene.html` shows the level needed: one character, one prop, one surprise. Expressions matter more than detail.
+**Drawn, only if they ask for that look or accept a draft.** Animate a simple scene as a web page with `window.DURATION` and `window.seek(t)`, film it with `scripts/film.py`, and use that clip. `assets/example-scene.html` shows the level needed: one character, one prop, one surprise. Expressions matter more than detail.
 
 **Filming it themselves.** Give a shot list: phone upright, three takes of the wide, one close-up, hold two seconds after the fail, bright light, no music in the room.
 
-## 5. Check
+## 6. Check
+
+- Would a stranger believe these are people, not stickers?
 
 - Watch the cut frame by frame. If the consequence is visible, cut earlier; if the trouble is not visible, cut later. Try two versions 0.15 s apart.
 - With the sound off, is it still clear and funny?

@@ -9,6 +9,7 @@ make_promo.py plan.json out.mp4      Needs ffmpeg and Pillow. plan.json:
  "sound": 0,                                             volume of the clip's own sound, 0 to 1
  "cards": [["Directed by", "OVERCONFIDENCE", 2.4]],      small line, big line, seconds; white on black
  "end": {"title": "Your name", "line": "Your point.", "small": "Where to get it", "seconds": 4.5, "back": "#ffce3a", "ink": "#17181d"},
+ "outro": "ending.mp4",                                  an animated ending, used after or instead of "end"
  "music": "music.wav", "serif": "font.ttf", "bold": "font.ttf"}
 """
 import json, os, subprocess, sys, tempfile
@@ -70,13 +71,16 @@ def main(plan, out):
         g.append(f"[s{i}]trim={a}:{b},setpts=PTS-STARTPTS{z},setsar=1[c{i}]")
     g.append("".join(f"[c{i}]" for i in range(len(marks))) + f"concat=n={len(marks)}[body];[body][1:v]overlay=0:0,format=yuv420p,setsar=1[v0]")
     ins = ["-i", rel(p["clip"]), "-i", f"{tmp}/cap.png"]
-    for i, (f, sec) in enumerate(stills): ins += ["-framerate", "30", "-loop", "1", "-t", str(sec), "-i", f]; g.append(f"[{i+2}:v]format=yuv420p,setsar=1[k{i}]")
+    for i, (f, sec) in enumerate(stills): ins += ["-framerate", "30", "-loop", "1", "-t", str(sec), "-i", f]; g.append(f"[{i+2}:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1[k{i}]")
+    if p.get("outro"):
+        f = rel(p["outro"]); sec = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f])); i = len(stills)
+        ins += ["-i", f]; g.append(f"[{i+2}:v]fps=30,{fmt},format=yuv420p,setsar=1[k{i}]"); stills.append((f, sec))
     g.append("[v0]" + "".join(f"[k{i}]" for i in range(len(stills))) + f"concat=n={len(stills)+1}[v]")
     total = cut - start + sum(s for _, s in stills); cmd = ["ffmpeg", "-v", "error", "-y"] + ins; maps = ["-map", "[v]"]; aud = []
     if p.get("music"): cmd += ["-i", rel(p["music"])]; g.append(f"[{len(stills)+2}:a]atrim=0:{total},apad=whole_dur={total}[m]"); aud.append("[m]")
     if p.get("sound"): g.append(f"[0:a]atrim={start}:{cut},asetpts=PTS-STARTPTS,volume={p['sound']},apad=whole_dur={total}[n]"); aud.append("[n]")
     if aud: g.append("".join(aud) + f"amix=inputs={len(aud)}:normalize=0[a]"); maps += ["-map", "[a]", "-c:a", "aac", "-b:a", "192k"]
-    subprocess.run(cmd + ["-filter_complex", ";".join(g)] + maps + ["-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-r", "30", "-t", str(total), "-movflags", "+faststart", out], check=True)
+    subprocess.run(cmd + ["-filter_complex", ";".join(g)] + maps + ["-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-r", "30", "-t", str(total), "-movflags", "+faststart", out], check=True)
     print(f"wrote {out}, {total:.1f} s. The cut to black is at {cut-start:.1f} s: start the music's silence there.")
 
 if __name__ == "__main__":

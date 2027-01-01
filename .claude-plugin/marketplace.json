@@ -29,13 +29,13 @@
       "name": "scroll-world-site",
       "source": "./plugins/scroll-world-site",
       "description": "Builds websites where scrolling carries the visitor through a 3D place.",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "punchline-promo",
       "source": "./plugins/punchline-promo",
       "description": "Makes short promos: confident setup, sudden fail, cut to credits, clear message.",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "logo-reveal",

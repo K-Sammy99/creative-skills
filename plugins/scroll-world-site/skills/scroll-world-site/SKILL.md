@@ -61,4 +61,4 @@ How the hand-off works: the page is a normal HTML element, warped with `matrix3d
 
 Open it and look at the start, each stop, the approach to the screen, the landing and the end of the page, at 1280 by 720 and 390 by 844. Check for: camera inside a wall, the word hidden, page edges not matching the screen, sideways scrolling, errors in the console. Fix and look again.
 
-Deliver as a published page or a folder ready to host, whichever the person asked for. If they want a clip to promote it, record the scroll in one take with a short line of text at each stop.
+Deliver as a published page or a folder ready to host, whichever the person asked for. If they want a clip to promote it, make it feel human: film a real hand scrolling the site on a real screen in a real room, in one take, with a short line of text at each stop. If nobody can film, record the scroll and say it is a screen recording. For a film of a place with people in it, use real footage or a connected AI video generator (state the cost and wait for a yes) rather than simple 3D shapes, unless the person asks for that look.
